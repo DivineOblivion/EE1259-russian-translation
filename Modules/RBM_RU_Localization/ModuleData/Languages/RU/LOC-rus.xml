@@ -37,6 +37,15 @@
     <string id="RBM_AI_030" text="БЛОКИ ЩИТОМ:"/>
     <string id="RBM_AI_031" text="ПАРИРОВАНИЯ ЩИТОМ:"/>
     <string id="RBM_AI_032" text="БЛОКИ ЩИТОМ С НЕВЕРНОЙ СТОРОНЫ:"/>
+    <string id="RBM_AI_033" text="Стойкость сломлена: Стойкость истощена, через защиту прошло {DMG} ед. урона в {PART}" />
+    <string id="RBM_AI_034" text="Стойкость врага сломлена: Стойкость истощена, через защиту прошло {DMG} ед. урона в {PART}" />
+    <string id="RBM_AI_035" text="голову" />
+    <string id="RBM_AI_036" text="шею" />
+    <string id="RBM_AI_037" text="грудь" />
+    <string id="RBM_AI_038" text="живот" />
+    <string id="RBM_AI_039" text="ноги" />
+    <string id="RBM_AI_040" text="левое плечо" />
+    <string id="RBM_AI_041" text="правое плечо" />
     <!-- Combat Module Strings -->
     <string id="RBM_COM_001" text="Попадание по противнику {TYPE}" />
     <string id="RBM_COM_002" text="Попадание по вам {TYPE}" />
@@ -49,8 +58,8 @@
     <string id="RBM_COM_009" text="Идеальная масса боеприпаса для дальности/урона, г: " />
     <string id="RBM_COM_010" text="Начальная скорость снаряда, м/с: " />
     <string id="RBM_COM_011" text="Сила натяжения с модификатором: " />
-    <string id="RBM_COM_012" text="Проникающий урон снаряда" />
-    <string id="RBM_COM_013" text="Рубящий урон снаряда" />
+    <string id="RBM_COM_012" text="Колющий урон снаряда" />
+    <string id="RBM_COM_013" text="Режущий урон снаряда" />
     <string id="RBM_COM_014" text="Соответствующий навык: " />
     <string id="RBM_COM_015" text="Урон снаряда" />
     <string id="RBM_COM_016" text="Коэффициент урона от взмаха:" />
@@ -116,28 +125,28 @@
     <string id="RBM_CON_056" text="Часть дневного жалованья, которую боец тратит на еду в течение дня. По умолчанию: 0.50." />
     <string id="RBM_CON_057" text="Часть дневного жалованья, которую боец тратит на выпивку за каждый день бездействия в поселении. По умолчанию: 0.25." />
     <string id="RBM_CON_059" text="Доля добычи с набега, которую бойцы оставляют себе. По умолчанию: 0.25." />
-    <string id="RBM_CON_061" text="Запас средств группы воинов одного типа, после превышения которого излишки начинают расходоваться. Этот запас равен их жалованью и содержанию за указанное количество дней. По умолчанию: 20." />
+    <string id="RBM_CON_061" text="Запас средств группы воинов одного типа, после превышения которого излишки начинают расходоваться. Этот запас равен их жалованью и содержанию снаряжения за указанное количество дней. По умолчанию: 20." />
     <string id="RBM_CON_063" text="Сколько дней группа воинов одного типа ждёт после покупки предмета роскоши до следующей такой покупки. По умолчанию: 20." />
     <string id="RBM_CON_064" text="Вероятность того, что за каждый час бездействия группа воинов одного типа с избыточным запасом средств купит предмет роскоши в поселении. По умолчанию: 0.02." />
     <string id="RBM_CON_066" text="Часть добычи с убитых и раненых врагов, которую победители уносят с собой. Остальное теряется. По умолчанию: 0.75." />
     <string id="RBM_CON_062" text="Сбросить настройки" />
     <string id="RBM_CON_070" text="Улучшение рядом с городом" />
     <string id="RBM_CON_071" text="Радиус снабжения для улучшения" />
-    <string id="RBM_CON_072" text="Максимальное расстояние до дружественного или нейтрального города (в единицах карты), при котором можно улучшать воинов. Требует включённой настройки «Улучшение рядом с городом». По умолчанию: 30." />
+    <string id="RBM_CON_072" text="Максимальное расстояние до дружественного или нейтрального города (в единицах карты), при котором можно улучшать воинов. Требует включённой настройки &quot;Улучшение рядом с городом&quot;. По умолчанию: 30." />
     <string id="RBM_CON_073" text="Стоимость лечения за класс" />
     <string id="RBM_CON_074" text="Сколько золота раненная группа воинов одного типа платит за ускоренное лечение во время отдыха в поселении с учётом класса войнов. Значение 0 отключает платное лечение. По умолчанию: 10." />
     <string id="RBM_CON_075" text="Скорость лечения в час" />
     <string id="RBM_CON_076" text="Максимальная доля раненых в группе воинов одного типа, которых платное лечение исцеляет за один час. Больший запас средств ускоряет выздоровление, но не делает его мгновенным. По умолчанию: 0.05." />
     <string id="RBM_CON_079" text="Доля лидера отряда" />
     <string id="RBM_CON_080" text="Базовая доля добычи, собранной бойцами после сражения, набега или разграбления, которую лидер отряда забирает себе в виде золота до распределения остатка между бойцами. Умножается на класс клана лидера плюс один: лидер без клана или из клана 0-го класса получает одну такую долю, а из клана 6-го класса — семь. Значение 0 оставляет бойцам всю добычу. По умолчанию: 0.05." />
-    <string id="RBM_CON_081" text="Ежедневное содержание" />
-    <string id="RBM_CON_082" text="Ежедневные расходы на одного бойца, рассчитываемые как доля полной стоимости его снаряжения, включая лошадь и упряжь. Сначала оплачивается из добычи бойцов, а недостающее — из золота лидера отряда. Значение 0 отключает содержание. По умолчанию: 0.005." />
-    <string id="RBM_CON_083" text="Запас содержания рекрута (в днях)" />
-    <string id="RBM_CON_084" text="На сколько дней содержания мобилизированный рекрут из деревни или города пополняет средства группы воинов своего типа по той же дневной ставке. Значение 0 не добавляет средств. По умолчанию: 20." />
+    <string id="RBM_CON_081" text="Ежедневное содержание снаряжения" />
+    <string id="RBM_CON_082" text="Ежедневные расходы на одного бойца, рассчитываемые как доля полной стоимости его снаряжения, включая лошадь и упряжь. Сначала оплачивается из добычи бойцов, а недостающее — из золота лидера отряда. Значение 0 отключает содержание снаряжения. По умолчанию: 0.005." />
+    <string id="RBM_CON_083" text="Запас расходов на содержание снаряжения рекрута (в днях)" />
+    <string id="RBM_CON_084" text="На сколько дней мобилизированный рекрут из деревни или города пополняет средства группы воинов своего типа для содержания снаряжения, рассчитанным по ежедневным расходам. Значение 0 не добавляет средств. По умолчанию: 20." />
     <string id="RBM_CON_087" text="Покупка верховых животных для улучшений" />
     <string id="RBM_CON_088" text="Для улучшения до конного воина больше не требуется и не расходуется лошадь из инвентаря: лошадь и упряжь оплачиваются золотом или добычей. Отключение возвращает ванильное требование лошади в инвентаре. По умолчанию: включено." />
-    <string id="RBM_CON_091" text="Доля содержания за собственный счёт" />
-    <string id="RBM_CON_092" text="Доля ежедневного содержания, которую покрывают бойцы из собственной добычи, для кланов, не связанный ни с каким королевством, или наемников по контракту (на время контракта его выплаты удваиваются). Недостающая сумма вычитается из золота лидера отряда. Присягнувшие вассалы и правители ничего не платят из собственных средств. По умолчанию: 1.00." />
+    <string id="RBM_CON_091" text="Доля содержания снаряжения за собственный счёт" />
+    <string id="RBM_CON_092" text="Доля ежедневных тран на содержание снаряжения, которую покрывают бойцы из собственной добычи, для кланов, не связанный ни с каким королевством, или наемников по контракту (на время контракта его выплаты удваиваются). Недостающая сумма вычитается из золота лидера отряда. Присягнувшие вассалы и правители ничего не платят из собственных средств. По умолчанию: 1.00." />
     <string id="RBM_CON_093" text="Подробный автобой" />
     <string id="RBM_CON_094" text="Логирование подробного автобоя" />
     <string id="RBM_CON_095" text="Логирование сражений" />
@@ -158,21 +167,21 @@
     <string id="RBM_SPOILS_012" text="Стоимость текущего снаряжения" />
     <string id="RBM_SPOILS_015" text="Поблизости нет дружественного города, который мог бы обеспечить это улучшение." />
     <string id="RBM_SPOILS_016" text="Как лидер отряда, вы получаете свою долю добычи в размере {AMOUNT} золотых." />
-    <string id="RBM_SPOILS_017" text="Содержание войска" />
+    <string id="RBM_SPOILS_017" text="Содержание снаряжения войска" />
     <string id="RBM_SPOILS_018" text="Резерв добычи" />
     <string id="RBM_SPOILS_019" text="{TOTAL} ({PER} на чел.)" />
-    <string id="RBM_SPOILS_020" text="Оплата содержания из добычи войска" />
+    <string id="RBM_SPOILS_020" text="Оплата содержания снаряжения из добычи войска" />
     <string id="RBM_SPOILS_021" text="Из них верховое животное: {AMOUNT}" />
-    <string id="RBM_SPOILS_022" text="Содержание" />
-    <string id="RBM_SPOILS_023" text="Содержание: {AMOUNT}" />
-    <string id="RBM_SPOILS_024" text="Ваши люди сняли с {?COUNT &gt; 1}{COUNT} оставленных пленников{?}оставленного пленника{\?} снаряжение и и оставили себе в качестве добычи на сумму {AMOUNT}." />
-    <string id="RBM_SPOILS_025" text="Ваши люди сняли с проданных пленников снаряжение и оставили себе в качестве добычи на сумму {AMOUNT}." />
-    <string id="RBM_SPOILS_026" text="Их снаряжение забрано в качестве в добычи:{newline}Вашим бойцам: {SPOILS}{newline}Ваша доля как лидера отряда: {CUT} золота" />
+    <string id="RBM_SPOILS_022" text="Содержание снаряжения" />
+    <string id="RBM_SPOILS_023" text="Содержание снаряжения: {AMOUNT}" />
+    <string id="RBM_SPOILS_024" text="Ваши люди сняли снаряжение с {?COUNT &gt; 1}{COUNT} оставленных пленников{?}оставленного пленника{\?} и получили добычу на сумму {AMOUNT}." />
+    <string id="RBM_SPOILS_025" text="Ваши люди сняли с проданных пленников снаряжение и разделили добычу на сумму {AMOUNT}." />
+    <string id="RBM_SPOILS_026" text="Их снаряжение забрано в качестве добычи:{newline}Вашим бойцам: {SPOILS}{newline}Ваша доля как лидера отряда: {CUT} золота" />
     <string id="RBM_SPOILS_027" text="{BASE}{newline}Вашим бойцам: {SPOILS}{newline}Ваша доля как лидера отряда: {CUT} золота" />
     <string id="RBM_SPOILS_028" text="Ваши спутники получают свою долю добычи в размере {AMOUNT} золотых." />
-    <string id="RBM_SPOILS_029" text="Ваши люди сняли с переданных пленников снаряжение и оставили себе в качестве добычи на сумму {AMOUNT}." />
+    <string id="RBM_SPOILS_029" text="Ваши люди сняли с переданных пленников снаряжение и оставили себе добычу на сумму {AMOUNT}." />
     <string id="RBM_SPOILS_030" text="Ваши люди разорили {SETTLEMENT}{.a}, опустошили рынки и захватили добычу на сумму {AMOUNT}." />
-    <string id="RBM_SPOILS_031" text="Всего {COUNT}: Вы заплатите {AMOUNT}" />
+    <string id="RBM_SPOILS_031" text="За всех {COUNT} вы заплатите {AMOUNT}" />
     <string id="RBM_UPGCAP_TITLE" text="Ежедневнвый бюджет на улучшения" />
     <string id="RBM_UPGCAP_UNLIMITED" text="Неогран." />
     <string id="RBM_militia_unpaid" text="Нечем платить" />
@@ -245,14 +254,14 @@
     <string id="RBM_TOU_003" text="Поздравляем! Проверка модификатора предмета «{Name}» пройдена: выпало {Roll}, требовалось {Need}." />
     <string id="RBM_TOU_004" text="Проверка модификатора предмета «{Name}» не пройдена: выпало {Roll}, требовалось {Need}." />
     <!-- module_strings.xml Strings -->
-    <string id="RBM_STR_001" text="{?IS_RIGHT}На правом фланге {TROOP_NAMES_BEGIN}{?IS_PLURAL} и {?}{\?}{TROOP_NAMES_END} наносят удар по противнику и отходят.{?}{\?}{?IS_LEFT}На левом фланге {TROOP_NAMES_BEGIN}{?IS_PLURAL} и {?}{\?}{TROOP_NAMES_END} наносят удар по противнику и отходят.{?}{\?}" />
-    <string id="RBM_STR_002" text="Пехота обходит врага с фланга." />
-    <string id="RBM_STR_003" text="Лучники обстреливают с флангов." />
-    <string id="RBM_STR_004" text="Кавалерия строится клином перед пехотой." />
-    <string id="RBM_STR_005" text="Обстреливать на расстоянии" />
-    <string id="RBM_STR_006" text="Нанести удар по противнику и отойти." />
+    <string id="RBM_STR_001" text="{?IS_RIGHT}Правый фланг — {TROOP_NAMES_BEGIN}{?IS_PLURAL} и {?}{\?}{TROOP_NAMES_END}: молниеносная атака с последующим отходом.{?}{\?}{?IS_LEFT}Левый фланг — {TROOP_NAMES_BEGIN}{?IS_PLURAL} и {?}{\?}{TROOP_NAMES_END}: молниеносная атака с последующим отходом.{?}{\?}" />
+    <string id="RBM_STR_002" text="Пехота: обход c фланга." />
+    <string id="RBM_STR_003" text="Лучники: обстрел с флангов." />
+    <string id="RBM_STR_004" text="Кавалерия: построение клином перед пехотой." />
+    <string id="RBM_STR_005" text="Схватка" />
+    <string id="RBM_STR_006" text="Молниеносно атаковать по противнику и отойти" />
     <string id="RBM_STR_007" text="Атаковать врага" />
-    <string id="RBM_STR_008" text="Вести обстрел с {SIDE_STRING} фланга" />
+    <string id="RBM_STR_008" text="Вести бой с {SIDE_STRING}{.g} фланга" />
     <string id="RBM_STR_009" text="Построиться клином перед пехотой" />
     <string id="RBM_STR_010" text="Мы планируем атаковать всеми силами, а лучниками обойти противника с фланга." />
     <string id="RBM_STR_011" text="Мы планируем разделить пехоту и ударить по ним со всех сторон." />
@@ -494,52 +503,52 @@
     <string id="RBM_SHI_062" text="{.MI}Украшенный{.aj} {.MI}восточный{.aj} {.MI}щит{.nn} {.MI}закреплённый{.aj} на предплечье" />
     <string id="RBM_SHI_063" text="{.MI}Небольшой{.aj} {.MI}круглый{.aj} {.MI}щит{.nn} катафрактария" />
     <!-- RBMCombat_unit_overhaul.xml Strings -->
-    <string id="RBM_OVH_001" text="Асерайский бывалый лучник" />
-    <string id="RBM_OVH_002" text="Вландийский средний всадник" />
-    <string id="RBM_OVH_003" text="Наемный конный лучник" />
-    <string id="RBM_OVH_004" text="Наемный конный лучник (вет.)" />
-    <string id="RBM_OVH_005" text="Наемный копейщик" />
-    <string id="RBM_OVH_006" text="Наемный пикинер" />
-    <string id="RBM_OVH_007" text="Элитный наемный пикинер" />
-    <string id="RBM_OVH_008" text="Наемный арбалетчик" />
-    <string id="RBM_OVH_009" text="Элитный наемный лучник с боевым луком" />
-    <string id="RBM_OVH_010" text="Всадник" />
-    <string id="RBM_OVH_011" text="Стургийский ударный воин" />
-    <string id="RBM_OVH_012" text="Сын боярина" />
-    <string id="RBM_OVH_013" text="Стургийский берсерк" />
-    <string id="RBM_OVH_014" text="Стургийский ульфхеднар" />
-    <string id="RBM_OVH_015" text="Баттанийский йомен-охотник" />
-    <string id="RBM_OVH_016" text="Баттанийский йомен-лучник" />
-    <string id="RBM_OVH_017" text="Баттанийский йомен-лучник (вет.)" />
-    <string id="RBM_OVH_018" text="Имперский обученный пращник" />
-    <string id="RBM_OVH_019" text="Имперский пращник (вет.)" />
-    <string id="RBM_OVH_020" text="Имперский легионер-пращник" />
-    <string id="RBM_OVH_021" text="Рыцарь Священного огня" />
-    <string id="RBM_OVH_022" text="Карахузаитский кочевник" />
-    <string id="RBM_OVH_023" text="Карахузаитский рейдер" />
-    <string id="RBM_OVH_024" text="Карахузаитский старейшина" />
-    <string id="RBM_OVH_025" text="Наемный варяг" />
-    <string id="RBM_OVH_026" text="Асерайский пращник" />
-    <string id="RBM_OVH_027" text="Элитный наемный варяг" />
-    <string id="RBM_OVH_028" text="Асерайский бывалый пращник" />
-    <string id="RBM_OVH_029" text="Наемный пращник" />
-    <string id="RBM_OVH_030" text="Наемный всадник" />
-    <string id="RBM_OVH_031" text="Асерайский опытный пращник" />
-    <string id="RBM_OVH_032" text="Наемный тяжёлый всадник" />
-    <string id="RBM_OVH_033" text="Сестра арбалета" />
-    <string id="RBM_OVH_034" text="Старшая сестра глефы" />
-    <string id="RBM_OVH_035" text="Сестра глефы" />
-    <string id="RBM_OVH_036" text="Имперский конный акрит" />
-    <string id="RBM_OVH_037" text="Джавал-новобранец с пращой" />
-    <string id="RBM_OVH_038" text="Джавал-пращник" />
-    <string id="RBM_OVH_039" text="Опытный джавал-пращник" />
-    <string id="RBM_OVH_040" text="Элитный наемный пращник" />
+    <string id="RBM_OVH_001" text="{.MA}Асерайский{.aj} {.MA}бывалый{.aj} {.MA}лучник{.nn}" />
+    <string id="RBM_OVH_002" text="{.MA}Вландийский{.aj} {.MA}средний{.aj} {.MA}всадник{.nn}" />
+    <string id="RBM_OVH_003" text="{.MA}Наемный{.aj} {.MA}конный{.aj} {.MA}лучник{.nn}" />
+    <string id="RBM_OVH_004" text="{.MA}Наемный{.aj} {.MA}конный{.aj} {.MA}лучник{.nn} (вет.)" />
+    <string id="RBM_OVH_005" text="{.MA}Наемный{.aj} {.MA}копейщик{.nn}" />
+    <string id="RBM_OVH_006" text="{.MA}Наемный{.aj} {.MA}пикинер{.nn}" />
+    <string id="RBM_OVH_007" text="{.MA}Элитный{.aj} {.MA}наемный{.aj} {.MA}пикинер{.nn}" />
+    <string id="RBM_OVH_008" text="{.MA}Наемный{.aj} {.MA}арбалетчик{.nn}" />
+    <string id="RBM_OVH_009" text="{.MA}Элитный{.aj} {.MA}наемный{.aj} {.MA}лучник{.nn} с боевым луком" />
+    <string id="RBM_OVH_010" text="{.MA}Всадник{.nn}" />
+    <string id="RBM_OVH_011" text="{.MA}Стургийский{.aj} {.MA}ударный{.aj} {.MA}воин{.nn}" />
+    <string id="RBM_OVH_012" text="{.MA}Сын{.nn} боярина" />
+    <string id="RBM_OVH_013" text="{.MA}Стургийский{.aj} {.MA}берсерк{.nn}" />
+    <string id="RBM_OVH_014" text="{.MA}Стургийский{.aj} {.MA}ульфхеднар{.nn}" />
+    <string id="RBM_OVH_015" text="{.MA}Баттанийский{.aj} {.MA}йомен{.nn}-{.MA}охотник{.nn}" />
+    <string id="RBM_OVH_016" text="{.MA}Баттанийский{.aj} {.MA}йомен{.nn}-{.MA}лучник{.nn}" />
+    <string id="RBM_OVH_017" text="{.MA}Баттанийский{.aj} {.MA}йомен{.nn}-{.MA}лучник{.nn} (вет.)" />
+    <string id="RBM_OVH_018" text="{.MA}Имперский{.aj} {.MA}обученный{.aj} {.MA}пращник{.nn}" />
+    <string id="RBM_OVH_019" text="{.MA}Имперский{.aj} {.MA}пращник{.nn} (вет.)" />
+    <string id="RBM_OVH_020" text="{.MA}Имперский{.aj} {.MA}легионер{.nn}-{.MA}пращник{.nn}" />
+    <string id="RBM_OVH_021" text="{.MA}Рыцарь{.nn} Священного огня" />
+    <string id="RBM_OVH_022" text="{.MA}Карахузаитский{.aj} {.MA}кочевник{.nn}" />
+    <string id="RBM_OVH_023" text="{.MA}Карахузаитский{.aj} {.MA}рейдер{.nn}" />
+    <string id="RBM_OVH_024" text="{.MA}Карахузаитский{.aj} {.MA}старейшина{.nn}" />
+    <string id="RBM_OVH_025" text="{.MA}Наемный{.aj} {.MA}варяг{.nn}" />
+    <string id="RBM_OVH_026" text="{.MA}Асерайский{.aj} {.MA}пращник{.nn}" />
+    <string id="RBM_OVH_027" text="{.MA}Элитный{.aj} {.MA}наемный{.aj} {.MA}варяг{.nn}" />
+    <string id="RBM_OVH_028" text="{.MA}Асерайский{.aj} {.MA}бывалый{.aj} {.MA}пращник{.nn}" />
+    <string id="RBM_OVH_029" text="{.MA}Наемный{.aj} {.MA}пращник{.nn}" />
+    <string id="RBM_OVH_030" text="{.MA}Наемный{.aj} {.MA}всадник{.nn}" />
+    <string id="RBM_OVH_031" text="{.MA}Асерайский{.aj} {.MA}опытный{.aj} {.MA}пращник{.nn}" />
+    <string id="RBM_OVH_032" text="{.MA}Наемный{.aj} {.MA}тяжёлый{.aj} {.MA}всадник{.nn}" />
+    <string id="RBM_OVH_033" text="{.FA}Сестра{.nn} арбалета" />
+    <string id="RBM_OVH_034" text="{.FA}Старший{.aj} {.FA}сестра{.nn} глефы" />
+    <string id="RBM_OVH_035" text="{.FA}Сестра{.nn} глефы" />
+    <string id="RBM_OVH_036" text="{.MA}Имперский{.aj} {.MA}конный{.aj} {.MA}акрит{.nn}" />
+    <string id="RBM_OVH_037" text="Джавал-{.MA}новобранец{.nn} с пращой" />
+    <string id="RBM_OVH_038" text="Джавал-{.MA}пращник{.nn}" />
+    <string id="RBM_OVH_039" text="{.MA}Опытный{.aj} джавал-{.MA}пращник{.nn}" />
+    <string id="RBM_OVH_040" text="{.MA}Элитный{.aj} {.MA}наемный{.aj} {.MA}пращник{.nn}" />
     <!-- Trade Good Repricing Strings -->
     <!-- Inventory Weight Column Strings -->
     <string id="RBM_CON_105" text="Столбец веса в инвентаре" />
     <string id="RBM_CON_106" text="Вес" />
     <string id="RBM_CON_107" text="Логирование экономики" />
-    <string id="RBM_CON_108" text="Записывает цепочку поставок товаров и продовольствия из деревень в города в каталог logs/economy рядом с файлом настроек: суточное производство каждой деревни, каждый отправленный отряд крестьян с его численностью, составом и грузом, запасы продовольствия каждого города и состояние всех поселений в конце дня. Подробно и будет полезно только для тонкой настройки экономики. По умолчанию: отключено." />
+    <string id="RBM_CON_108" text="Записывает цепочку поставок товаров и продовольствия из деревень в города в каталог logs/economy рядом с файлом настроек: ежедневное производство каждой деревни, каждый отправленный отряд крестьян с его численностью, составом и грузом, запасы продовольствия каждого города и состояние всех поселений в конце дня. Подробно и будет полезно только для тонкой настройки экономики. По умолчанию: отключено." />
     <string id="RBM_CON_109" text="Множитель начального золота" />
     <string id="RBM_CON_110" text="Увеличивает количество золота, выдаваемых при создании персонажа в начале новой кампании. Применяется только к новой игре, загруженное сохранение сохраняет прежнее золото. По умолчанию: 5.0x." />
     <!-- AI Kick and Bash Strings -->
@@ -560,16 +569,16 @@
     <string id="RBM_CON_133" text="Отряд может улучшать воинов только внутри дружественного или нейтрального поселения либо в пределах &quot;Радиуса снабжения для улучшения&quot; т дружественного или нейтрального города. Новое снаряжение берётся с рынка этого города. Для отрядов ИИ ограничиваются только улучшения, оплачиваемые золотом. На бандитов ограничение не действует. Отключение позволяет улучшать воинов где угодно. Требуется &quot;Множитель стоимости улучшения воинов&quot; выше 0. По умолчанию: включено." />
     <string id="RBM_CON_134" text="Добавляет столбец веса предметов в окна инвентаря и торговли. Показывает вес одной единицы предмета. Применяется после перезапуска игры. По умолчанию: включено." />
     <string id="RBM_CON_135" text="Когда две стороны под управлением ИИ вступают в полевое сражение или штурм и у каждой достаточно воинов, предлагает наблюдать за боем со свободной камерой. Наблюдаемый бой является лишь копией: сражение на карте рассчитывается отдельно. Требуется мод RTS Camera. По умолчанию: отключено." />
-    <string id="RBM_CON_136" text="В автобое каждый удар рассчитывается по фактическому снаряжению воинов: броне отдельных частей тела, щитам и используемым снарядам, а не только по классу бойца. Отключение возвращает автобой оригинальной игры, включая &quot;Бегство в автобое&quot; и &quot;Навыки в автобое&quot;. По умолчанию: включено." />
+    <string id="RBM_CON_136" text="В автобое каждый удар рассчитывается по фактическому снаряжению воинов: броне отдельных частей тела, щитам и используемым снарядам, а не только по классу бойца. Отключение возвращает автобой оригинальной игры, а вместе с этим отключаются и &quot;Бегство в автобое&quot;, и &quot;Навыки в автобое&quot;. По умолчанию: включено." />
     <string id="RBM_CON_137" text="В автобое сторона, у которой осталось менее 50 воинов и которая несёт значительно большие потери, чем противник, может обратиться в бегство вместо боя до последнего человека. Выжившие спасаются. Чем сильнее перевес противника, тем выше вероятность бегства. Не действует на штурмы. Требуется включённый &quot;Подробный автобой&quot;. По умолчанию: отключено." />
     <string id="RBM_CON_138" text="Сила отряда, отображаемая в окне встречи и учитываемая лордами ИИ при решении атаковать, бежать или собирать армии, рассчитывается по снаряжению, подготовке и лошадям воинов, а также навыкам их командира, а не только по классу бойцов. На сам расчёт автобоя настройка не влияет, поэтому отображаемая сила не позволяет точно предсказать его исход. По умолчанию: включено." />
-    <string id="RBM_CON_139" text="В автобое войска распределяются по построениям под командованием капитанов, как в настоящем сражении. Боевые навыки каждого капитана действуют на его построение, а навыки командира, повышающие здоровье, — на его воинов. Заменяет фиксированный бонус оригинальной игры за количество навыков капитана. Требуется включённый &quot;Подробный автобой&quot;. По умолчанию: включено." />
+    <string id="RBM_CON_139" text="В автобое войска распределяются на подразделения под командованием капитанов, как в настоящем сражении. Боевые навыки каждого капитана действуют на его подразделение, а навыки командира, повышающие здоровье, — на его воинов. Заменяет фиксированный бонус оригинальной игры за количество навыков капитана. Требуется включённый &quot;Подробный автобой&quot;. По умолчанию: включено." />
     <string id="RBM_CON_140" text="Использует параметры блокирования, парирования и выбора атак ближнего боя из оригинальной игры вместо параметров RBM, зависящих от навыков бойца. Также позволяет настройке сложности боевого ИИ снижать точность стрельбы ИИ в моде RBM так же сильно, как в оригинальной игре. Требуется включённый модуль RBM AI. По умолчанию: отключено." />
     <string id="RBM_CON_141" text="При осаде RBM не позволяет защитникам терять боевой дух из-за гибели товарищей, поэтому гарнизон удерживает стены до последнего бойца. При включении этой настройки, когда остаётся менее 50 защитников и их сила составляет менее половины силы атакующих, потери снижают боевой дух вдвое сильнее. Выжившие могут отступить в цитадель для последней обороны. Требуется включённый модуль RBM AI. По умолчанию: отключено." />
     <string id="RBM_CON_142" text="Показывает шкалу вашей стойкости в бою (и шкалу выносливости, при включённой &quot;Системе выносливости&quot;). Также на несколько секунд после обмена ударами с противником отображает его имя, здоровье, стойкость и выносливость. Требуются включённые модуль RBM AI и &quot;Система стойкости&quot;. По умолчанию: включено." />
     <string id="RBM_CON_143" text="Умножает максимальную стойкость вашего персонажа и скорость её восстановления. При включённой &quot;Системе выносливости&quot; также умножает максимальную выносливость и скорость её восстановления. На бойцов ИИ не действует. Требуются включённые модуль RBM AI и &quot;Система стойкости&quot;. По умолчанию: 1x." />
     <string id="RBM_CON_144" text="Атаки, блокирование и пропущенные удары расходуют выносливость. Тяжёлая броня увеличивает расход, а высокий навык Атлетичности снижает его. Уставший боец наносит меньше урона, медленнее передвигается, атакует и перезаряжает оружие, хуже блокирует и быстрее теряет стойкость. При выносливости выше 85% здоровье постепенно восстанавливается. Требуются включённые модуль RBM AI и &quot;Система стойкости&quot;. По умолчанию: включено." />
-    <string id="RBM_CON_145" text="Блокирование, парирование и попадания расходуют стойкость, которая восстанавливается со временем. При её истощении боец может пошатнуться, выронить оружие или щит, упасть с лошади либо получить урон через защиту. Отключение также отключает систему выносливости и интерфейс стойкости. Требуется включённый модуль RBM AI. По умолчанию: включено" />
+    <string id="RBM_CON_145" text="Блокирование, парирование и попадания расходуют стойкость, которая восстанавливается со временем. При её истощении боец может пошатнуться, выронить оружие или щит, упасть с лошади либо получить урон через защиту. Отключение также отключает систему выносливости и интерфейс стойкости. Требуется включённый модуль RBM AI. По умолчанию: включено." />
     <string id="RBM_CON_146" text="Замедляет время в 4 раза на 0,75 секунд, когда вы убили или оглушили противника или сломили его стойкость. Требуется включённый модуль RBM AI; для замедления при сломе стойкости также нужна &quot;Система стойкости&quot;. По умолчанию: включено." />
     <string id="RBM_CON_147" text="Изменяет указанный у оружия колющий урон, который ИИ учитывает при выборе между выпадом и взмахом. При расчёте фактического проникающего урона RBM отменяет этот множитель, поэтому выпады наносят примерно одинаковый урон при любом значении. Низкие значения заставляют ИИ чаще выбирать взмахи. По умолчанию: 0.05." />
     <string id="RBM_CON_148" text="Стрелы и болты, выпущенные вами из лука или арбалета, вылетают примерно на 5 градусов выше направления прицеливания. Они летят по более высокой дуге, а прицел перестаёт указывать место попадания. Действует только на игрока; пращи и метательное оружие не затрагиваются. По умолчанию: отключено." />
@@ -626,6 +635,517 @@
     <string id="RBM_E_002" text="{.FI}Украшенный{.aj} посуда{@Plural}{.MI}Ящик{.nnp} украшенной посуды{\@}" />
     <string id="RBM_E_003" text="{.MI}Эль{@Plural}{.FI}Бочка{.nnp} эля{\@}" />
     <string id="RBM_E_004" text="{.FA}Овца{@Plural}{.FA}Овцы{\@}" />
+
+    <!-- Ledger: table column headings (used to be literal text in RBMLedger.xml) -->
+    <string id="RBM_LEDGER_H_CARAV" text="Карав." />
+    <string id="RBM_LEDGER_H_CITIZEN" text="Горожане" />
+    <string id="RBM_LEDGER_H_CIT_IN" text="Гор. (+)" />
+    <string id="RBM_LEDGER_H_CIT_OUT" text="Гор. (-)" />
+    <string id="RBM_LEDGER_H_CONSUMED_DAY" text="Расход/день" />
+    <string id="RBM_LEDGER_H_DAY" text="День" />
+    <string id="RBM_LEDGER_H_DAYS" text="Дней" />
+    <string id="RBM_LEDGER_H_DELIV" text="Дост." />
+    <string id="RBM_LEDGER_H_DEMAND" text="Спрос" />
+    <string id="RBM_LEDGER_H_DEMAND_DAY" text="Спрос/день" />
+    <string id="RBM_LEDGER_H_EATEN" text="Потр. еды" />
+    <string id="RBM_LEDGER_H_EQUIPMENT" text="Снаряжение и материалы" />
+    <string id="RBM_LEDGER_H_EVENTS" text="События" />
+    <string id="RBM_LEDGER_H_FILLED" text="Удовл." />
+    <string id="RBM_LEDGER_H_FOOD" text="Продовольствие" />
+    <string id="RBM_LEDGER_H_GARR" text="Гарн." />
+    <string id="RBM_LEDGER_H_GARRISON" text="Гарнизон" />
+    <string id="RBM_LEDGER_H_GOODS" text="Товары (спрос / запас)" />
+    <string id="RBM_LEDGER_H_HEARTH" text="Очаги" />
+    <string id="RBM_LEDGER_H_MIL" text="Опол." />
+    <string id="RBM_LEDGER_H_MILITIA" text="Ополчение" />
+    <string id="RBM_LEDGER_H_PARTY" text="Отряды" />
+    <string id="RBM_LEDGER_H_PROD" text="Произв." />
+    <string id="RBM_LEDGER_H_PRODUCED_DAY" text="Производство/день" />
+    <string id="RBM_LEDGER_H_PRODUCTION" text="Производство" />
+    <string id="RBM_LEDGER_H_PROSP" text="Благопол." />
+    <string id="RBM_LEDGER_H_PROSPERITY" text="Благополучие" />
+    <string id="RBM_LEDGER_H_STOCK" text="Запас" />
+    <string id="RBM_LEDGER_H_TOWN" text="Город" />
+    <string id="RBM_LEDGER_H_TREAS" text="Казна" />
+    <string id="RBM_LEDGER_H_TREASURY" text="Казна" />
+    <string id="RBM_LEDGER_H_TRS_IN" text="Казна (+)" />
+    <string id="RBM_LEDGER_H_TRS_OUT" text="Казна (-)" />
+    <string id="RBM_LEDGER_H_VALUE" text="Стоимость" />
+    <string id="RBM_LEDGER_H_VILLAGE" text="Деревня" />
+    <string id="RBM_LEDGER_H_WANTED_DAY" text="Потребность/день" />
+    <string id="RBM_LEDGER_H_WEALTH" text="Достаток" />
+    <string id="RBM_LEDGER_H_WORKSHOPS" text="Мастерские" />
+
+    <!-- Ledger: strings the code has always used but this file never listed -->
+    <string id="RBM_LEDGER_CLOSE" text="Закрыть" />
+    <string id="RBM_LEDGER_CONSUMED" text="Удовлетворено" />
+    <string id="RBM_LEDGER_DAY" text="день" />
+    <string id="RBM_LEDGER_DELIVERED_HDR" text="Доставлено крестьянами" />
+    <string id="RBM_LEDGER_DEMAND" text="cпрос" />
+    <string id="RBM_LEDGER_EATEN_HDR" text="Ежедн. потребление еды" />
+    <string id="RBM_LEDGER_EV_ARRIVE" text="Крестьяне прибыли в город" />
+    <string id="RBM_LEDGER_EV_CAPTURED" text="Смена владельца" />
+    <string id="RBM_LEDGER_EV_DISPATCH" text="Крестьяне отправились в город" />
+    <string id="RBM_LEDGER_EV_LOOTED" text="Разграблена" />
+    <string id="RBM_LEDGER_EV_RAID" text="Подвергается налету" />
+    <string id="RBM_LEDGER_EV_SIEGE" text="Под осадой" />
+    <string id="RBM_LEDGER_EXPENSE" text="Расход" />
+    <string id="RBM_LEDGER_FOOD_HINT_HDR" text="Еда на рынке" />
+    <string id="RBM_LEDGER_HEARTH" text="Очаги" />
+    <string id="RBM_LEDGER_HIST_OLDNEW" text="от ранних к поздним" />
+    <string id="RBM_LEDGER_INCOME" text="Доход" />
+    <string id="RBM_LEDGER_FLOW_HEADER" text="{HEADER} ({GOLD} зол.)" />
+    <string id="RBM_LEDGER_FLOW_LINE" text="{NAME}: {GOLD} зол." />
+    <string id="RBM_LEDGER_SRC_TARIFF" text="Рыночная пошлина" />
+    <string id="RBM_LEDGER_SRC_TRADE" text="Рыночная торговля" />
+    <string id="RBM_LEDGER_SRC_COMMISSION" text="Сбор с торговых сделок" />
+    <string id="RBM_LEDGER_SRC_DELIVERY" text="Поставки крестьян" />
+    <string id="RBM_LEDGER_SRC_HOMECOMING" text="Выручка деревни" />
+    <string id="RBM_LEDGER_SRC_VILLAGE_DEMAND" text="Расходы деревни" />
+    <string id="RBM_LEDGER_SRC_MAINTENANCE" text="Содержание снаряжения и ремонт" />
+    <string id="RBM_LEDGER_SRC_UPGRADE" text="Улучшение войск" />
+    <string id="RBM_LEDGER_SRC_TROOP_GOODS" text="Снабжение войск" />
+    <string id="RBM_LEDGER_SRC_CAROUSING" text="Кутежи солдат" />
+    <string id="RBM_LEDGER_SRC_SURGERY" text="Услуги лекарей" />
+    <string id="RBM_LEDGER_SRC_GARRISON_WAGE" text="Содержание гарнизона" />
+    <string id="RBM_LEDGER_SRC_GARRISON_FOOD" text="Продовольствие для гарнизона" />
+    <string id="RBM_LEDGER_SRC_GARRISON_RECRUIT" text="Снаряжение новобранцев гарнизона" />
+    <string id="RBM_LEDGER_SRC_MILITIA" text="Содержание ополчения" />
+    <string id="RBM_LEDGER_SRC_ADMIN" text="Управление поселением" />
+    <string id="RBM_LEDGER_SRC_CONSTRUCTION" text="Строительство" />
+    <string id="RBM_LEDGER_SRC_BOOST" text="Оплата строительных работ" />
+    <string id="RBM_LEDGER_SRC_RECRUIT" text="Плата за найм новобранцев" />
+    <string id="RBM_LEDGER_SRC_TOWN_ARMS" text="Снаряжение добровольцев" />
+    <string id="RBM_LEDGER_SRC_VILLAGE_ARMS" text="Снаряжение деревенских новобранцев" />
+    <string id="RBM_LEDGER_SRC_CASTLE_ARMS" text="Снаряжение замкового ополчения" />
+    <string id="RBM_LEDGER_SRC_CARAVAN" text="Караван снабжения" />
+    <string id="RBM_LEDGER_SRC_CARAVAN_INVEST" text="Караван-вложение" />
+    <string id="RBM_LEDGER_SRC_CARAVAN_REPAY" text="Караван-погашение" />
+    <string id="RBM_LEDGER_SRC_WEALTH_TAX" text="Налог на достаток" />
+    <string id="RBM_LEDGER_SRC_RANSOM" text="Выкуп пленников" />
+    <string id="RBM_LEDGER_SRC_WORKSHOP_WAGES" text="Оплата труда в мастерских" />
+    <string id="RBM_LEDGER_SRC_CASTLE_INCOME" text="Доходы замка" />
+    <string id="RBM_LEDGER_SRC_DEARTH" text="Помощь в закупке продовольствия" />
+    <string id="RBM_LEDGER_SRC_SEED" text="Начальное распределение денег" />
+    <string id="RBM_LEDGER_SRC_RAID" text="Потери от набегов" />
+    <string id="RBM_LEDGER_SRC_SIEGE" text="Потери от осад" />
+    <string id="RBM_LEDGER_SRC_SACK" text="Потери от разграбления" />
+    <string id="RBM_LEDGER_INDEPENDENT" text="Независим." />
+    <string id="RBM_LEDGER_MISSING" text="Недостаёт" />
+    <string id="RBM_LEDGER_M_HEARTH" text="Очаги" />
+    <string id="RBM_LEDGER_M_MILITIA" text="Ополчение" />
+    <string id="RBM_LEDGER_M_PROD" text="Произв." />
+    <string id="RBM_LEDGER_M_WEALTH" text="Достаток" />
+    <string id="RBM_LEDGER_NONE" text="(нет)" />
+    <string id="RBM_LEDGER_OG_AMMO" text="Боеприпасы" />
+    <string id="RBM_LEDGER_OG_ARMOR" text="Броня" />
+    <string id="RBM_LEDGER_OG_HARNESS" text="Упряжь" />
+    <string id="RBM_LEDGER_OG_HORSES" text="Лошади" />
+    <string id="RBM_LEDGER_OG_LIVESTOCK" text="Скот" />
+    <string id="RBM_LEDGER_OG_MATERIALS" text="Материалы" />
+    <string id="RBM_LEDGER_OG_MELEE" text="Оружие ближнего боя" />
+    <string id="RBM_LEDGER_OG_OTHER" text="Другое" />
+    <string id="RBM_LEDGER_OG_PACK" text="Вьючные животные" />
+    <string id="RBM_LEDGER_OG_RANGED" text="Оружие дальнего боя" />
+    <string id="RBM_LEDGER_OG_SHIELDS" text="Щиты" />
+    <string id="RBM_LEDGER_OG_THROWN" text="Метательное оружие" />
+    <string id="RBM_LEDGER_PLACEHOLDER" text="Эта вкладка ещё не реализована. Здесь будет отображаться статистика." />
+    <string id="RBM_LEDGER_PROD_HINT_HALTED" text="(производство остановлено)" />
+    <string id="RBM_LEDGER_PROD_HINT_HDR" text="Ежедневное производство" />
+    <string id="RBM_LEDGER_PROD_HINT_TOTAL" text="Всего" />
+    <string id="RBM_LEDGER_SUPPLY" text="запас" />
+    <string id="RBM_LEDGER_TAB_OVERVIEW" text="Обзор" />
+    <string id="RBM_LEDGER_TAB_TOWNS" text="Города" />
+    <string id="RBM_LEDGER_TAB_VILLAGES" text="Деревни" />
+    <string id="RBM_LEDGER_TIER_BASIC" text="Базовый" />
+    <string id="RBM_LEDGER_TIER_INACTIVE" text="(спрос на эту группу товаров ещё не возник)" />
+    <string id="RBM_LEDGER_TIER_LUXURY" text="Премиальный" />
+    <string id="RBM_LEDGER_TIER_MEDIUM" text="Средний" />
+    <string id="RBM_LEDGER_TITLE" text="Журнал RBM" />
+    <string id="RBM_LEDGER_TODAY" text="Сегодня" />
+    <string id="RBM_LEDGER_TOTAL" text="Всего" />
+    <string id="RBM_LEDGER_T_CARAVAN" text="Покупки караванов" />
+    <string id="RBM_LEDGER_T_CITIZEN" text="Горожане" />
+    <string id="RBM_LEDGER_T_EATEN" text="Потребление еды" />
+    <string id="RBM_LEDGER_T_FOOD" text="Продовольствие" />
+    <string id="RBM_LEDGER_T_GARRISON" text="Гарнизон" />
+    <string id="RBM_LEDGER_T_MILITIA" text="Ополчение" />
+    <string id="RBM_LEDGER_T_PARTY" text="Покупки отрядов" />
+    <string id="RBM_LEDGER_T_PRISONERS" text="Пленники" />
+    <string id="RBM_LEDGER_T_PROSPERITY" text="Благополучие" />
+    <string id="RBM_LEDGER_T_TREASURY" text="Казна" />
+    <string id="RBM_LEDGER_T_VILLAGER" text="Поставки" />
+    <string id="RBM_LEDGER_UNBOUND" text="Несвязан." />
+    <string id="RBM_LEDGER_UNITS_GOLD" text="{UNITS} ({GOLD} зол.)" />
+    <string id="RBM_LEDGER_WANTED" text="Потребность" />
+    <string id="RBM_LEDGER_WS_CONSUMED_HDR" text="Ежедневное потребление" />
+    <string id="RBM_LEDGER_WS_PRODUCED_HDR" text="Ежедневное производство" />
+
+    <!-- Settlement spending bubbles on the campaign map -->
+    <string id="RBM_SPOILS_DRUNK_01" text="пропивает {AMT} дин." />
+    <string id="RBM_SPOILS_DRUNK_02" text="тратит {AMT} дин. на эль и кости" />
+    <string id="RBM_SPOILS_DRUNK_03" text="оставляет {AMT} дин. в таверне" />
+    <string id="RBM_SPOILS_DRUNK_04" text="тратит на тосты {AMT} дин." />
+    <string id="RBM_SPOILS_DRUNK_05" text="кутит и спускает {AMT} дин." />
+    <string id="RBM_SPOILS_DRUNK_06" text="угощает всех выпивкой на {AMT} дин." />
+    <string id="RBM_SPOILS_DRUNK_07" text="заливает за воротник на {AMT} дин." />
+    <string id="RBM_SPOILS_DRUNK_08" text="играет и пьёт на {AMT} дин." />
+    <string id="RBM_SPOILS_DRUNK_09" text="делает таверну богаче на {AMT} дин." />
+    <string id="RBM_SPOILS_DRUNK_10" text="спускает {AMT} дин. на шумную попойку" />
+    <string id="RBM_SPOILS_DRUNK_11" text="промачивает горло за {AMT} дин." />
+    <string id="RBM_SPOILS_DRUNK_12" text="оставляет {AMT} дин. на стойке" />
+    <string id="RBM_SPOILS_DRUNK_13" text="пьёт за здоровье горожан и тратит {AMT} дин." />
+    <string id="RBM_SPOILS_DRUNK_14" text="спускает {AMT} дин. на вино и песни" />
+    <string id="RBM_SPOILS_DRUNK_15" text="спускает {AMT} дин.на выпивку" />
+    <string id="RBM_SPOILS_DRUNK_16" text="веселится на {AMT} дин." />
+    <string id="RBM_TROOP_FOOD_01" text="покупает продовольствие: {LIST} — {AMT} дин." />
+    <string id="RBM_TROOP_FOOD_02" text="запасает продовольствие: {LIST} — {AMT} дин." />
+    <string id="RBM_TROOP_FOOD_03" text="закупает припасы: {LIST} — {AMT} дин." />
+    <string id="RBM_TROOP_FOOD_04" text="пополняет запасы: {LIST} — {AMT} дин." />
+    <string id="RBM_TROOP_FOOD_05" text="набивает сумки припасами: {LIST} — {AMT} дин." />
+    <string id="RBM_TROOP_LUX_01" text="позволяет себе роскошь: {LIST} — {AMT} дин." />
+    <string id="RBM_TROOP_LUX_02" text="балует себя покупками: {LIST} — {AMT} дин." />
+    <string id="RBM_TROOP_LUX_03" text="раскошеливается на покупки: {LIST} — {AMT} дин." />
+    <string id="RBM_TROOP_LUX_04" text="покупает приглянувшиеся товары: {LIST} — {AMT} дин." />
+    <string id="RBM_TROOP_LUX_05" text="покупает для себя: {LIST} — {AMT} дин." />
+
+    <!-- Auto-resolve panel and custom battle -->
+    <string id="RBM_CB_PRESET_HINT" text="Ctrl+S: Сохранить настройки   |   Ctrl+L: Загрузить настройки" />
+    <string id="RBM_SIM_CHRONICLE" text="Боевая хроника" />
+    <string id="RBM_SIM_TITLE" text="RBM Campaign — Подробный автобой" />
+    
+    <!-- Auto-resolve panel: header, counts and phases -->
+    <string id="RBM_SIM_PHASE_DEPLOYING" text="РАЗВЁРТЫВАНИЕ" />
+    <string id="RBM_SIM_PHASE_DEPLOYING_DESC" text="Войска выстраиваются на поле боя" />
+    <string id="RBM_SIM_PHASE_APPROACH" text="СБЛИЖЕНИЕ" />
+    <string id="RBM_SIM_PHASE_ASSAULT" text="ШТУРМ" />
+    <string id="RBM_SIM_PHASE_VOLLEY" text="ЗАЛП" />
+    <string id="RBM_SIM_PHASE_SKIRMISH" text="СХВАТКА" />
+    <string id="RBM_SIM_PHASE_MELEE" text="БЛИЖНИЙ БОЙ" />
+    <string id="RBM_SIM_PHASE_ROUT" text="БЕГСТВО" />
+    <string id="RBM_SIM_PHASE_EVENT" text="{PHASE} — {FLAVOR}" />
+    <string id="RBM_SIM_ROUND" text="Раунд {ROUND}" />
+    <string id="RBM_SIM_ROUND_DIVIDER" text="──── Раунд {ROUND} ────" />
+    <string id="RBM_SIM_SIEGE_INFO" text="Ширина фронта: {ATK_WIDTH} vs {DEF_WIDTH} · Влияние стен: {WALL}%" />
+    <string id="RBM_SIM_COUNT_INF" text="ПЕХ: {COUNT}" />
+    <string id="RBM_SIM_COUNT_RAN" text="ДАЛ: {COUNT}" />
+    <string id="RBM_SIM_COUNT_CAV" text="КАВ: {COUNT}" />
+    <string id="RBM_SIM_COUNT_TOTAL" text="Всего: {COUNT} / {START}" />
+    <string id="RBM_SIM_NAME_UNKNOWN_SIDE" text="Неизвестно" />
+    <string id="RBM_SIM_NAME_UNKNOWN_SOLDIER" text="{.MA}неизвестный{.aj} {.MA}воин{.nn}" />
+    <string id="RBM_SIM_NAME_A_LORD" text="{.MA}лорд{.nn}" />
+    <string id="RBM_SIM_NAME_A_LORD_START" text="{.MA}Лорд{.nn}" />
+    <string id="RBM_SIM_NAME_A_SOLDIER" text="{.MA}воин{.nn}" />
+    <string id="RBM_SIM_NAME_YOU" text="Ваш персонаж" />
+    <string id="RBM_SIM_NAME_UNKNOWN_ASSAILANT" text="{.MA}неизвестный{.aj} {.MA}противник{.nn}" />
+    <string id="RBM_SIM_NAME_AN_ATTACKER" text="{.MA}противник{.nn}" />
+    <!-- {NAME} is a troop or hero name; the tag marks attacker/defender side -->
+    <string id="RBM_SIM_TAG_ATK" text="[АТК] {NAME}" />
+    <string id="RBM_SIM_TAG_DEF" text="[ЗАЩ] {NAME}" />
+    <string id="RBM_SIM_DMG" text="({DMG} ед. урона)" />
+
+    <!-- Auto-resolve chronicle: phase flavor lines -->
+    <string id="RBM_SIM_VOLLEY_01" text="Стрелы застилают небо" />
+    <string id="RBM_SIM_VOLLEY_02" text="Над полем боя звенят тетивы" />
+    <string id="RBM_SIM_VOLLEY_03" text="Первые стрелы находят свою цель" />
+    <string id="RBM_SIM_VOLLEY_04" text="Град стрел обрушивается на врага" />
+    <string id="RBM_SIM_VOLLEY_05" text="Стрелы взмывают в небо и дождём сыплются на врага" />
+    <string id="RBM_SIM_VOLLEY_06" text="Воздух наполнен зловещим свистом стрел" />
+    <string id="RBM_SIM_VOLLEY_07" text="Над головами одна за другой проносятся тучи стрел" />
+    <string id="RBM_SIM_VOLLEY_08" text="Лучники дают залп — небо чернеет от стрел" />
+    <string id="RBM_SIM_VOLLEY_09" text="Тетивы тысячи луков звенят как одна" />
+    <string id="RBM_SIM_VOLLEY_10" text="Смертоносный град стрел собирает кровавую жатву" />
+    <string id="RBM_SIM_VOLLEY_11" text="Лучники осыпают плотные ряды врага стрелами" />
+    <string id="RBM_SIM_VOLLEY_12" text="Тучи стрел взвиваются в небо и затмевают солнце" />
+    <string id="RBM_SIM_SKIRMISH_01" text="Конница выдвигается вперёд, осыпая врага дротиками" />
+    <string id="RBM_SIM_SKIRMISH_02" text="Между сближающимися рядами войск схлёстываются всадники" />
+    <string id="RBM_SIM_SKIRMISH_03" text="Всадники пришпоривают коней, держа дротиками наготове" />
+    <string id="RBM_SIM_SKIRMISH_04" text="Расстояние сокращается, начинается схватка" />
+    <string id="RBM_SIM_SKIRMISH_05" text="Лёгкая конница разворачивается и бьёт по флангам" />
+    <string id="RBM_SIM_SKIRMISH_06" text="Конница с грохотом несётся по открытой местности" />
+    <string id="RBM_SIM_SKIRMISH_07" text="Всадники опускают копья и врываются в схватку" />
+    <string id="RBM_SIM_SKIRMISH_08" text="Дротики летят сквозь пыль между рядами войск" />
+    <string id="RBM_SIM_SKIRMISH_09" text="На краю схватки конные воины обмениваются ударами" />
+    <string id="RBM_SIM_SKIRMISH_10" text="Земля содрогается, когда конные воины сходятся в бою" />
+    <string id="RBM_SIM_SKIRMISH_11" text="Застрельщики устремляются вперёд, метая свои дротики" />
+    <string id="RBM_SIM_SKIRMISH_12" text="Грохочут копыта и дротики сверкают на солнце" />
+    <string id="RBM_SIM_MELEE_01" text="Сталь звенит о сталь, когда сталкиваются боевые порядки" />
+    <string id="RBM_SIM_MELEE_02" text="Стена щитов прогибается под натиском" />
+    <string id="RBM_SIM_MELEE_03" text="Пехота наконец сближается на расстояние удара мечом" />
+    <string id="RBM_SIM_MELEE_04" text="Боевые порядки сходятся с оглушительным грохотом" />
+    <string id="RBM_SIM_MELEE_05" text="Воины рубятся и напирают друг на друга в тесном ближнем бою" />
+    <string id="RBM_SIM_MELEE_06" text="Ближний бой превращается в бурлящую массу железа и плоти" />
+    <string id="RBM_SIM_MELEE_07" text="Щиты разлетаются в щепки под натиском ударов" />
+    <string id="RBM_SIM_MELEE_08" text="Под звон мечей воины падают, крича от боли" />
+    <string id="RBM_SIM_MELEE_09" text="Битва превращается в жестокий рукопашный бой" />
+    <string id="RBM_SIM_MELEE_10" text="Сверкают клинки, кровь заливает истоптанную землю" />
+    <string id="RBM_SIM_MELEE_11" text="В грязи два войска теснят друг друга" />
+    <string id="RBM_SIM_MELEE_12" text="Воины бьются за жизнь, поднимая клубы пыли" />
+    <string id="RBM_SIM_MELEE_13" text="Первые ряды — сплошная стена щитов, крови и железа" />
+    <string id="RBM_SIM_MELEE_14" text="Топоры и мечи рассекают доспехи и кости" />
+    <string id="RBM_SIM_APPROACH_01" text="Под обстрелом воины бегут по открытому полю к стенам" />
+    <string id="RBM_SIM_APPROACH_02" text="Осаждающие наступают под градом стрел" />
+    <string id="RBM_SIM_APPROACH_03" text="Перед воротами растут груды тел" />
+    <string id="RBM_SIM_APPROACH_04" text="Открытое пространство перед стенами — смертельная ловушка" />
+    <string id="RBM_SIM_APPROACH_05" text="Защитники обрушивают шквальный огонь на приближающиеся колонны" />
+    <string id="RBM_SIM_APPROACH_06" text="С крепостных стен обрушиваются стрелы на атакующих" />
+    <string id="RBM_SIM_APPROACH_07" text="Штурмовые колонны пробиваются вперёд под шквалом арбалетных болтов" />
+    <string id="RBM_SIM_APPROACH_08" text="Воины десятками гибнут, пересекая открытое поле" />
+    <string id="RBM_SIM_APPROACH_09" text="Со стен сыплются раскалённый песок и камни" />
+    <string id="RBM_SIM_APPROACH_10" text="Воины медленно продвигаются под смертоносным обстрелом" />
+    <string id="RBM_SIM_APPROACH_11" text="Осадные башни со скрипом движутся вперёд под градом стрел и камней" />
+    <string id="RBM_SIM_ASSAULT_01" text="Штурмовые лестницы с грохотом ударяются о стены!" />
+    <string id="RBM_SIM_ASSAULT_02" text="У проломов начинается штурм" />
+    <string id="RBM_SIM_ASSAULT_03" text="Воины потоком устремляются в бреши" />
+    <string id="RBM_SIM_ASSAULT_04" text="На крепостных стенах кипит рукопашный бой" />
+    <string id="RBM_SIM_ASSAULT_05" text="Осаждающие с боем взбираются на стены" />
+    <string id="RBM_SIM_ASSAULT_06" text="Защитники опрокидывают лестницы, но на смену им поднимают новые" />
+    <string id="RBM_SIM_ASSAULT_07" text="В надвратной башне идёт бойня" />
+    <string id="RBM_SIM_ASSAULT_08" text="Кровь стекает по крепостным стенам" />
+    <string id="RBM_SIM_ASSAULT_09" text="На узких проходах вдоль стены звенят мечи" />
+    <string id="RBM_SIM_ASSAULT_10" text="Пролом завален телами воинов обеих сторон" />
+    <string id="RBM_SIM_ASSAULT_11" text="Несмотря на тяжёлые потери, на стену взбираются всё новые воины" />
+    <string id="RBM_SIM_ROUT_01" text="Воины дрогнули!" />
+    <string id="RBM_SIM_ROUT_02" text="Строй рушится, воины бегут!" />
+    <string id="RBM_SIM_ROUT_03" text="Паника охватывает войско!" />
+    <string id="RBM_SIM_ROUT_04" text="Воины бросают оружие и бегут!" />
+    <string id="RBM_SIM_ROUT_05" text="Бегство началось, и его уже ничем не остановить!" />
+    <string id="RBM_SIM_ROUT_06" text="Воины не выдерживают, разворачиваются и бегут!" />
+    <string id="RBM_SIM_ROUT_07" text="Отступление превращается в паническое бегство!" />
+    <string id="RBM_SIM_ROUT_08" text="Воины бегут, не слушая криков командиров!" />
+    <string id="RBM_SIM_ROUT_09" text="Боевой строй превращается в бегущую толпу!" />
+    <string id="RBM_SIM_ROUT_10" text="Знамёна падают, воины разбегаются во все стороны!" />
+
+    <!-- Auto-resolve chronicle: rout, losses and siege engines -->
+    <!-- RBM_SIM_ROUT_INLINE_xx are the RBM_SIM_ROUT_xx lines as they read inside RBM_SIM_ROUT_EVENT_* -->
+    <string id="RBM_SIM_ROUT_EVENT_ATK" text="Атакующие {FLAVOR} (бежавших: {COUNT})" />
+    <string id="RBM_SIM_ROUT_EVENT_DEF" text="Защитники {FLAVOR} (бежавших: {COUNT})" />
+    <string id="RBM_SIM_ROUT_INLINE_01" text="дрогнули!" />
+    <string id="RBM_SIM_ROUT_INLINE_02" text="теряют строй, воины бегут!" />
+    <string id="RBM_SIM_ROUT_INLINE_03" text="один за другим поддаются панике!" />
+    <string id="RBM_SIM_ROUT_INLINE_04" text="бросают оружие и бегут!" />
+    <string id="RBM_SIM_ROUT_INLINE_05" text="обратились в бегство — их уже не остановить!" />
+    <string id="RBM_SIM_ROUT_INLINE_06" text="не выдерживают, разворачиваются и бегут!" />
+    <string id="RBM_SIM_ROUT_INLINE_07" text="отступают, но затем в панике бросаются бежать!" />
+    <string id="RBM_SIM_ROUT_INLINE_08" text="бегут, не слушая криков командиров!" />
+    <string id="RBM_SIM_ROUT_INLINE_09" text="теряют строй и бегут беспорядочной толпой!" />
+    <string id="RBM_SIM_ROUT_INLINE_10" text="роняют знамёна и разбегаются во все стороны!" />
+    <!-- RBM_SIM_HALF_xx / RBM_SIM_QUARTER_xx fill {FLAVOR} in RBM_SIM_MILESTONE_* -->
+    <string id="RBM_SIM_MILESTONE_ATK" text="Атакующие {FLAVOR}" />
+    <string id="RBM_SIM_MILESTONE_DEF" text="Защитники {FLAVOR}" />
+    <string id="RBM_SIM_HALF_01" text="потеряли половину войска — поле усеяно телами павших" />
+    <string id="RBM_SIM_HALF_02" text="дрогнули — в строю осталась лишь половина войска" />
+    <string id="RBM_SIM_HALF_03" text="понесли тяжёлые потери — половина воинов выбыла из строя" />
+    <string id="RBM_SIM_HALF_04" text="истекают кровью — на ногах держится едва ли половина из них" />
+    <string id="RBM_SIM_HALF_05" text="заплатили страшную цену — полегла половина войска" />
+    <string id="RBM_SIM_HALF_06" text="редеют на глазах — бреши в их рядах всё шире" />
+    <string id="RBM_SIM_HALF_07" text="с трудом держат строй после тяжёлых потерь" />
+    <string id="RBM_SIM_QUARTER_01" text="гибнут один за другим — в строю осталась едва ли четверть" />
+    <string id="RBM_SIM_QUARTER_02" text="на грани полного разгрома" />
+    <string id="RBM_SIM_QUARTER_03" text="всё ещё держатся — на поле боя осталась лишь горстка воинов" />
+    <string id="RBM_SIM_QUARTER_04" text="потеряли три четверти своих воинов" />
+    <string id="RBM_SIM_QUARTER_05" text="отчаянно сражаются разрозненными группами — большая часть их товарищей уже пала" />
+    <string id="RBM_SIM_QUARTER_06" text="почти разбиты — уцелевшие ещё сражаются, но участь их решена" />
+    <string id="RBM_SIM_QUARTER_07" text="едва держатся — последние ряды вот-вот дрогнут" />
+    <!-- RBM_SIM_ARTY_xx fill {FLAVOR} in RBM_SIM_ARTY_KILLED / RBM_SIM_ARTY_KILLED_WOUNDED -->
+    <string id="RBM_SIM_ARTY_KILLED" text="{FLAVOR}. Убито: {KILLED}" />
+    <string id="RBM_SIM_ARTY_KILLED_WOUNDED" text="{FLAVOR}. Убито: {KILLED}, ранено: {WOUNDED}" />
+    <string id="RBM_SIM_ARTY_01" text="Камни обрушиваются на защитников" />
+    <string id="RBM_SIM_ARTY_02" text="Валун пробивает брешь в строю" />
+    <string id="RBM_SIM_ARTY_03" text="Осадные орудия сеют смерть на стенах" />
+    <string id="RBM_SIM_ARTY_04" text="Тяжёлые камни разрывают воинов на части" />
+    <string id="RBM_SIM_ARTY_05" text="Камень из катапульты прокладывает себе путь сквозь толпу" />
+    <string id="RBM_SIM_ARTY_06" text="Укрепления содрогаются под ударами камней из требушетов" />
+    <string id="RBM_SIM_ARTY_07" text="Тяжёлые камни бьют точно в цель, содрогая землю" />
+    <string id="RBM_SIM_ARTY_08" text="Расчёты осадных машин налегают изо всех сил — очередной камень взмывает в небо" />
+    <string id="RBM_SIM_ARTY_09" text="Осадные орудия дают залп, и на врага обрушивается град камней" />
+    <string id="RBM_SIM_ARTY_DESTROY_01" text="Вражеское осадное орудие разлетается в щепки!" />
+    <string id="RBM_SIM_ARTY_DESTROY_02" text="Прямое попадание разносит осадную машинуна куски!" />
+    <string id="RBM_SIM_ARTY_DESTROY_03" text="Метко выпущенный камень разбивает вражескую осадную машину!" />
+    <string id="RBM_SIM_ARTY_DESTROY_04" text="Орудие разлетается на части — во все стороны летят обломки и обрывки канатов!" />
+    <string id="RBM_SIM_ARTY_DESTROY_05" text="Орудие рушится, и расчёт едва успевает отскочить!" />
+
+    <!-- Auto-resolve chronicle: the round's hardest blow, by weapon. {STRIKER}/{VICTIM} are side-tagged names (RBM_SIM_TAG_*) -->
+    <string id="RBM_SIM_KILL_SWORD_01" text="{STRIKER} сражает ударом меча {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_SWORD_02" text="{STRIKER} рубит с плеча {VICTIM}{.a}"/>
+    <string id="RBM_SIM_KILL_SWORD_03" text="{STRIKER} пронзает мечом {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_SWORD_04" text="{STRIKER} разит мечом {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_DAGGER_01" text="{STRIKER} вонзает кинжал в бок {VICTIM}{.d}" />
+    <string id="RBM_SIM_KILL_DAGGER_02" text="{STRIKER} разит ножом {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_DAGGER_03" text="{STRIKER} бьёт кинжалом в живот {VICTIM}{.d}" />
+    <string id="RBM_SIM_KILL_AXE_01" text="{STRIKER} наносит глубокую рану топором {VICTIM}{.d}" />
+    <string id="RBM_SIM_KILL_AXE_02" text="{STRIKER} валит ударом топора {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_AXE_03" text="{STRIKER} рубит топором наотмашь {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_AXE_04" text="{STRIKER} обрушивает топор на {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_MACE_01" text="{STRIKER} сбивает с ног тяжёлым ударом {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_MACE_02" text="{STRIKER} валит ударом сверху {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_MACE_03" text="{STRIKER} наносит сокрушительный удар {VICTIM}{.d}" />
+    <string id="RBM_SIM_KILL_MACE_04" text="{STRIKER} бьёт с размаху, сбивая с ног {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_POLE_01" text="{STRIKER} поражает колющим ударом {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_POLE_02" text="{STRIKER} пронзает копьём {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_POLE_03" text="{STRIKER} сражает копьём {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_POLE_04" text="{STRIKER} пронзает насквозь {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_BOW_01" text="{STRIKER} сражает выстрелом из лука {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_BOW_02" text="{STRIKER} пронзает стрелой {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_BOW_03" text="{STRIKER} всаживает стрелу в бок {VICTIM}{.g}" />
+    <string id="RBM_SIM_KILL_BOW_04" text="{STRIKER} сбивает с ног метким выстрелом {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_XBOW_01" text="{STRIKER} сражает арбалетным болтом {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_XBOW_02" text="{STRIKER} пронзает болтом {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_XBOW_03" text="{STRIKER} валит выстрелом из арбалета {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_JAV_01" text="{STRIKER} поражает дротиком {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_JAV_02" text="{STRIKER} метает копьё и пронзает насквозь {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_JAV_03" text="{STRIKER} издали пронзает дротиком {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_TAXE_01" text="{STRIKER} попадает метательным топором в {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_TAXE_02" text="{STRIKER} наносит глубокую рану метательным топором {VICTIM}{.d}" />
+    <string id="RBM_SIM_KILL_TAXE_03" text="{STRIKER} сбивает с ног броском топора {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_TKNIFE_01" text="{STRIKER} попадает метательным ножом в {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_TKNIFE_02" text="{STRIKER} сражает метким броском ножа {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_SLING_01" text="{STRIKER} попадает в голову камнем из пращи {VICTIM}{.d}" />
+    <string id="RBM_SIM_KILL_SLING_02" text="{STRIKER} сбивает с ног камнем {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_SLING_03" text="{STRIKER} сражает метким броском из пращи {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_SHOOT_01" text="{STRIKER} сражает метким выстрелом {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_SHOOT_02" text="{STRIKER} простреливает бок {VICTIM}{.d}" />
+    <string id="RBM_SIM_KILL_SHOOT_03" text="{STRIKER} поражает издалека {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_THROW_01" text="{STRIKER} издали поражает метким броском {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_THROW_02" text="{STRIKER} сбивает с ног метким броском {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_MELEE_01" text="{STRIKER} сбивает с ног {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_MELEE_02" text="{STRIKER} валит с ног {VICTIM}{.a}" />
+    <string id="RBM_SIM_KILL_MELEE_03" text="{STRIKER} сражает в ближнем бою {VICTIM}{.a}" />
+
+    <!-- Other strings the code uses that this file never listed -->
+    <string id="RBMArtisanStanding" text="Влияние ремесленника" />
+    <string id="RBM_ARTISAN_SCALE" text="Городские ремесла" />
+    <string id="RBM_CASTLE_SELF_SUFFICIENCY" text="Самообеспечение замка" />
+    <string id="RBM_CON_022" text="Замедление времени в бою" />
+    <string id="RBM_CON_023" text="Мгновенное убийство при атаке из засады" />
+    <string id="RBM_CON_030" text="Система выносливости (требуется &quot;Система стойкости&quot;)" />
+    <string id="RBM_CON_111" text="Плата за найм" />
+    <string id="RBM_CON_112" text="Производство в деревнях" />
+    <string id="RBM_CON_113" text="Множитель суточного выпуска каждой деревни: объем производства, вместимость склада и всплывающая подсказка о производстве. При значении ниже 1 деревни производят меньше, выше 1 — больше. По умолчанию: 0.50." />
+    <string id="RBM_CON_114" text="Производство в мастерских" />
+    <string id="RBM_CON_115" text="Множитель скорости переработки сырья в каждой мастерской. Применяется после поправки RBM на благополучие города. При значении ниже 1 мастерские работают медленнее, выше 1 — быстрее. По умолчанию: 1.00." />
+    <string id="RBM_FOOD_FARMLANDS" text="Поля" />
+    <string id="RBM_FOOD_MARKET" text="Запасы еды на рынке" />
+    <string id="RBM_FOOD_PRISONERS" text="Пленники" />
+    <string id="RBM_FOOD_SHORTAGE" text="Нехватка продовольствия" />
+    <string id="RBM_PROSPERITY_HEARTH" text="Вклад окрестных деревень" />
+    <string id="RBM_PROSPERITY_HUNGER" text="Голод" />
+    <string id="RBM_STARVE_001" text="Потери от голода среди раненых в вашем отряде: {DEAD}." />
+    <string id="RBM_VILLAGE_WAREHOUSE" text="Склад" />
+    <string id="RBM_WORKSHOP_SCALE" text="Доля мастерской" />
+    <string id="RBM_construction_reserve" text="Резерв на строительство" />
+    <string id="RBM_construction_spend" text="Ежедневные расходы на строительство" />
+    <string id="RBM_garr_size" text="Достаток города (RBM)" />
+    <string id="RBM_spoils_tt" text="Добыча" />
+    <string id="RBM_wealth_castle" text="Достаток замка" />
+    <string id="RBM_wsPayroll" text="Выплаты работникам" />
+    <string id="RBM_wsPayrollHint" text="Работники мастерской получают {RATE}% от каждой продажи сверх ежедневной оплаты, указанной выше, пока капитал мастерской превышает {THRESHOLD}. За последние сутки изготовлено партий: {CYCLES}, выплачено динаров: {PAID}." />
+    <string id="RBM_wsPayrollHintIdle" text="Работники мастерской получают {RATE}% от каждой продажи сверх ежедневной оплаты, указанной выше, пока капитал мастерской превышает {THRESHOLD}. С начала этой игровой сессии мастерская ещё не выпустила ни одной партии." />
+    <string id="rbm_garr_full" text="Гарнизон близок к пределу численности" />
+    <string id="rbm_garr_rate" text="Пополнение гарнизона за счёт казны" />
+    <string id="rbm_garr_rate_capped" text="Пополнение гарнизона за счёт казны (до {MAX} в день)" />
+    <string id="rbm_garr_res" text="Удержание — казна ниже резерва ({RES})" />
+    <string id="rbm_garr_shed" text="Избыток — сокращение (требуемая казна: {KEEP})" />
+    <string id="rbm_garr_subsidy" text="Удержание — доплачивает содержание: {WHO}" />
+    <string id="rbm_garr_maint_subsidy_line" text="Доплаты на содержание снаряжения гарнизона" />
+    <string id="rbm_garr_subsidy_town" text="городской резерв" />
+    <string id="rbm_garrison_drill" text="Учения гарнизона" />
+    <string id="rbm_villager_convoy_carry" text="Торговый конвой" />
+
+
+    <!-- Other strings the code uses that this file never listed -->
+    <string id="RBM_CFG_BUILD_BUDGET" text="Доля казны на строительство" />
+    <string id="RBM_CFG_BUILD_BUDGET_HINT" text="Доля казны владения, которую каждый день откладывают на строительство. Проекты оплачиваются из этого резерва и личных средств владельца. Чем больше доля, тем быстрее владение строит за свой счёт. При 0 отчисления из казны прекращаются. По умолчанию: 0.01." />
+    <string id="RBM_CFG_BUILD_COST" text="Множитель стоимости строительства" />
+    <string id="RBM_CFG_BUILD_COST_HINT" text="Во сколько раз проекты дороже, чем в базовой игре. В RBM одно очко строительства стоит один динар. При базовых ценах на проект уходят налоги примерно за неделю, поэтому множитель повышает стоимость до суммы, которую владение копит годами. При значении 1 действуют базовые цены. По умолчанию: 250." />
+    <string id="RBM_CFG_CARAVAN_INVEST" text="Инвестиции караванов" />
+    <string id="RBM_CFG_CARAVAN_INVEST_HINT" text="Караван из богатого города привозит нуждающемуся городу средства на покупку товаров. Сумма записывается как долг. Когда достаток города восстановится, он погасит долг из повышенного налога на достаток. Требует включённой настройки &quot;Караваны снабжения королевств&quot;. По умолчанию: включено." />
+    <string id="RBM_CFG_CARAVAN_LOG" text="Логирование караванов" />
+    <string id="RBM_CFG_CARAVAN_LOG_HINT" text="Записывает в logs/caravans рядом с файлом настроек отправку и прибытие караванов снабжения, продажи, вложенные и возвращённые средства, а также потери караванов в пути. Требует включённой настройки &quot;Караваны снабжения королевств&quot;. По умолчанию: включено." />
+    <string id="RBM_CFG_CAT_CAMPAIGN" text="RBM Campaign" />
+    <string id="RBM_CFG_CAT_MODULE" text="Модуль и симуляция" />
+    <string id="RBM_CFG_CAT_SPOILS" text="Добыча в боях и набегах" />
+    <string id="RBM_CFG_CAT_UPGRADES" text="Улучшение воинов" />
+    <string id="RBM_CFG_CAT_UPKEEP" text="Содержание поселений" />
+    <string id="RBM_CFG_CAT_WAGES" text="Жалованье и содержание снаряжения" />
+    <string id="RBM_CFG_DESERTER_RAIDERS" text="Дезертиры-налётчики" />
+    <string id="RBM_CFG_DESERTER_RAIDERS_HINT" text="Отряды дезертиров преследуют крестьянские конвои, караваны поблизости и совершают набеги на слабо защищённые деревни, если превосходят цель по силам. При отключении дезертиры ведут себя как в базовой игре. По умолчанию: включено." />
+    <string id="RBM_CFG_FL_ATTACK" text="Передовая - Вес продвижения вперед" />
+    <string id="RBM_CFG_FL_ATTACK_HINT" text="Множитель показателя 'продвинуться вперёд к моей цели'. При значении выше 1 воины более агресивны, а строй становится менее плотным. При значении ниже 1 они чаще держат позицию. По умолчанию: 1.00." />
+    <string id="RBM_CFG_FL_BACKSTEP" text="Передовая - Вес продвижения назад" />
+    <string id="RBM_CFG_FL_BACKSTEP_HINT" text="Множитель показателя 'продвинуться назад и уступить место свежему бойца'. При значении выше 1 воины в первой шеренге сменяются чаще. По умолчанию: 1.00." />
+    <string id="RBM_CFG_FL_CLOSE" text="Передовая - Вес смыкания строя" />
+    <string id="RBM_CFG_FL_CLOSE_HINT" text="Множитель показателя 'закрыть разрыв между моим ближайшим соседом'. При значении выше 1 строй плотнее, и стена щитов держится лучше. При значении ниже 1 воины реже смыкают ряды. По умолчанию: 1.00." />
+    <string id="RBM_CFG_FL_HOLD" text="Передовая - Задержка принятия решений" />
+    <string id="RBM_CFG_FL_HOLD_HINT" text="Воин выполняет выбранное действие от 0 до указанного числа секунд, а затем выбирает заново. Время каждый раз определяется случайно. Чем выше значение, тем реже воины меняют действия и тем меньше нагрузка на процессор. По умолчанию: 2.00." />
+    <string id="RBM_CFG_FL_MIN_SIZE" text="Передовая - Минимальная численность строя" />
+    <string id="RBM_CFG_FL_MIN_SIZE_HINT" text="&quot;Система передовой&quot; действует, когда в строю есть хотя бы указанное число воинов. Бойцы, временно вышедшие из строя, в расчёт не входят. Меньшие подразделения атакуют как обычно. По умолчанию: 25." />
+    <string id="RBM_CFG_FL_SIDESTEP" text="Передовая - Вес продвижения в сторону" />
+    <string id="RBM_CFG_FL_SIDESTEP_HINT" text="Множитель показателя 'продвинуться в сторону (влево/вправо), чтобы обойти стоящего впереди бойца'. При значении выше 1 воины чаще обходят остановившуюся первую шеренгу, растягивая строй вширь. По умолчанию: 1.00." />
+    <string id="RBM_CFG_FL_SYSTEM" text="Система передовой" />
+    <string id="RBM_CFG_FL_SYSTEM_HINT" text="В атакующем строю пехоты или лучников каждый воин раз в несколько секунд решает: продвигаться вперёд, назад, в сторону, сомкнуть строй или удерживать позицию в строю. При отключении бойцы идут в ближний бой по обычным правилам RBM. Кавалеристы и лучники по-прежнему могут атаковать без привязки к месту в строю, а пехота разворачивается к цели по прежним правилам. По умолчанию: включено." />
+    <string id="RBM_CFG_KINGDOM_CARAVANS" text="Караваны снабжения королевств" />
+    <string id="RBM_CFG_KINGDOM_CARAVANS_HINT" text="Караваны перевозят излишки товаров в города того же королевства, где этих товаров не хватает. Товары снимаются с одного рынка и продаются на другом. На караваны можно нападать. При отключении на карте остаются обычные караваны базовой игры. По умолчанию: включено." />
+    <string id="RBM_CFG_POWER_LOG" text="Логирование силы войск" />
+    <string id="RBM_CFG_SIM_HIT_DETAIL" text="Запись каждого удара в журнал автобоя" />
+    <string id="RBM_CARAVAN_SUPPLY_ROUTE" text="Караван снабжения ({FROM} → {TO})" />
+    <string id="RBM_CARAVAN_SUPPLY_FROM" text="Караван снабжения ({FROM})" />
+    <string id="RBM_CARAVAN_SUPPLY" text="Караван снабжения" />
+    <string id="RBM_CARAVAN_RELIEF_ROUTE" text="Караван ден. помощи ({FROM} → {TO})" />
+    <string id="RBM_CARAVAN_RELIEF_FROM" text="Караван ден. помощи ({FROM})" />
+    <string id="RBM_CARAVAN_RELIEF" text="Караван ден. помощи" />
+    <string id="RBM_CB_SAVE_TITLE" text="Сохранить настройки боя" />
+    <string id="RBM_CB_LOAD_TITLE" text="Загрузить настройки боя" />
+    <string id="RBM_CB_PRESET_FILTER" text="Файл настроек боя (XML)" />
+    <string id="RBM_CB_SAVED" text="Настройки боя «{NAME}» сохранены." />
+    <string id="RBM_CB_LOADED" text="Настройки боя «{NAME}» загружены." />
+    <!-- Recruit pool strings the code uses that this file never listed -->
+    <string id="rbm_garr_rate_pool_cost" text="{RECRUIT} · резерв рекрутов {POOL} · {COST}" />
+    <string id="rbm_garr_manpower" text="Мало рекрутов (гарнизон оставляет в резерве {RES})" />
+    <!-- Config screen: AI lords buy equipment -->
+    <string id="RBM_CFG_LORD_EQUIP" text="Покупка снаряжения лордами под управлением ИИ" />
+    <string id="RBM_CFG_LORD_EQUIP_HINT" text="Лорды под управлением ИИ тратят золото в городах на улучшение своего боевого снаряжения, выбирая предметы своей культуры. Отключите эту настройку, если снаряжением лордов управляет другой мод. По умолчанию: включено." />
+    <!-- Building tooltips: the RBM line under each building (used to be literal text in BuildingEffectTooltips.cs) -->
+    <string id="RBM_BLD_FORT" text="RBM: оборона при осаде +10/20/30% · расходы на содержание снаряжения гарнизона и ополчения −0/5/10%" />
+    <string id="RBM_BLD_BARRACKS" text="RBM: стоимость вооружения рекрутов гарнизона и ополчения −5/10/15% · ежедневное пополнение гарнизона и ополчения +1/2/3 при наличии средств в казне · базовая численность гарнизона +20/40/60 (после этого порога на каждого бойца уходит больше рекрутов) · базовая численность ополчения +2/3/5% населения владения" />
+    <string id="RBM_BLD_TRAINING" text="RBM: стоимость улучшения воинов гарнизона −5/10/15% · гарнизон и ополчение получают +10/20/30 ед. опыта в день (вместо указанных выше 1/2/3) · базовая численность ополчения +1/2/3% от населения владения" />
+    <string id="RBM_BLD_GUARD_TOWN" text="RBM: пошлина на торговлю караванов и путников +0.3/0.6/1.0 п. п. · осуждённые работают на стройках владения" />
+    <string id="RBM_BLD_GUARD_CASTLE" text="RBM: пошлина на торговлю караванов и путников +0.3/0.6/1.0 п. п. · осуждённые работают на стройках владения · базовая численность ополчения +2/3/5% от населения замка (заменяет указанную выше прибавку к ополчению за день; ежедневный набор зависит от казарм)" />
+    <string id="RBM_BLD_CASTELLAN" text="RBM: 10/20/30% рекрутов гарнизона вступают в него как элитные воины своей культуры · содержание конных воинов гарнизона −10/20/30% · максимальный резерв рекрутов +10/20/30%" />
+    <string id="RBM_BLD_CRAFTSMEN" text="RBM: ежедневный доход замка с его земель +10/20/30%" />
+    <string id="RBM_BLD_FARMLANDS" text="RBM: производство продовольствия в замке +10/20/30% (вместо фиксированной прибавки 6/12/18 ед. в день)" />
+    <string id="RBM_BLD_TAX_OFFICE" text="RBM: доход от налога на достаток и монетного двора +5/10/15% для владения и его лорда" />
+    <string id="RBM_BLD_MARKET" text="RBM: пошлина на все сделки в поселении +10/20/30%" />
+    <string id="RBM_BLD_GRANARY" text="RBM: вместо фиксированного предела амбар вмещает запас продовольствия на 40/50/60 дней потребления владения (30 дней без амбара). Городской рынок прекращает закупать продовольствие при заполнении этого запаса." />
+    <string id="RBM_BLD_MASON" text="RBM: эффективность строительства +5/10/15% · суточный предел строительных работ +10/20/30% (вместо прибавки к строительству за день)" />
+    <string id="RBM_BLD_WATERWORKS" text="RBM: вклад остальных городских построек в благополучие +10/20/30%" />
+    <string id="RBM_BLD_ROADS" text="RBM: производство товаров в связанных деревнях +5/10/15% · прирост резерва рекрутов в них +10/20/30%" />
+    <string id="RBM_BLD_DAILY_TRAIN_MILITIA" text="RBM: пока действует проект, прирост резерва рекрутов +25%, а базовая численность ополчения повышается на 3% от населления города" />
+    <string id="RBM_BLD_DAILY_MILITIA_HOUSING" text="RBM: пока действует проект, прирост резерва рекрутов +25%" />
+    <string id="RBM_BLD_DAILY_RAISE_TROOPS" text="RBM: пока действует проект, прирост резерва рекрутов +50%, а базовая численность ополчения повышается на 3% от населления замка" />
+    <!-- Config screen: ranged reload applies to AI -->
+    <string id="RBM_CFG_THRUST_MOD" text="Модификатор выпада" />
+    <string id="RBM_CFG_STAMINA" text="Система выносливости" />
+    <string id="RBM_CFG_RELOAD_AI" text="Настройка скорости перезарядки для ИИ" />
+    <string id="RBM_CFG_RELOAD_AI_HINT" text="При включении лучники и арбалетчики под управлением ИИ используют выбранную &quot;Скорость перезарядки дальнобойного оружия&quot; (ванильную, реалистичную или полуреалистичную). При отключении эта настройка действует только для игрока, а ИИ сохраняет свою фиксированную скорость. По умолчанию: отключено." />
+    <!-- Config screen (4.5.3): armor sliders, flying arrow thickness, ranged aim arc, RBM Campaign hint, debug-section hints -->
+    <string id="RBM_CFG_ARMOR_EFF" text="Эффективность брони" />
+    <string id="RBM_CFG_ARMOR_EFF_HINT" text="Умножает показатель брони. Чем он выше, тем меньше урона воины в броне получают от любого оружия. На воинов без брони настройка не влияет. Дополнительные настройки брони ниже учитывают уже умноженный показатель. Также влияет на автобой и расчёт силы войск. По умолчанию: 1.00." />
+    <string id="RBM_CFG_CAT_ADV_ARMOR" text="Дополнительные настройки брони" />
+    <string id="RBM_CFG_ARMOR_MULT" text="Множитель брони" />
+    <string id="RBM_CFG_ARMOR_MULT_HINT" text="Определяет, сколько урона от тупой травмы поглощает броня при ударе без пробития. Урон от тупой травмы умножается на 100 / (100 + броня × этот множитель). Чем выше значение, тем меньше урона получают воины в броне. Проникающий урон не меняется. Настройка также влияет на автобой и расчёт силы войск. Формула использует показатель брони после применения &quot;Эффективности брони&quot;. Например, при &quot;Эффективности брони&quot;=1.5 и &quot;Множителе брони&quot;=2 броня в формуле учитывается втройне. По умолчанию: 2.00." />
+    <string id="RBM_CFG_BLUNT_MULT" text="Множитель урона от тупой травмы" />
+    <string id="RBM_CFG_BLUNT_MULT_HINT" text="Умножает урон от тупой травмы, который остаётся после поглощения удара бронёй. Действует для всех видов оружия и в автобое. Чем ниже значение, тем меньше урона от тупой травмы получают воины в броне. Проникающий урон не меняется. Сначала &quot;Эффективность брони&quot; определяет, какую часть удара броня остановит и сколько урона при этом поглотит. Затем этот множитель применяется к оставшемуся урону от тупой травмы. По умолчанию: 1.00." />
+    <string id="RBM_CFG_ARMOR_PEN" text="Порог пробития брони" />
+    <string id="RBM_CFG_ARMOR_PEN_HINT" text="Порог пробития равен показателю брони, умноженному на коэффициент оружия и эту настройку. Часть урона выше порога пробивает броню. Остальная часть уходит в расчёт тупой травмы. Чем выше порог, тем меньше проникающего урона. То же правило действует для щитов и в автобое. Для расчёта берётся показатель брони после применения &quot;Эффективности брони&quot;. Например, при э&quot;Эффективности брони&quot;=1.5 и &quot;Порог пробития брони&quot;=1.2 броня остановит в 1.8 раза больше урона, чем при настройках по умолчанию. По умолчанию: 1.00." />
+    <string id="RBM_CFG_ARROW_THICK" text="Толщина летящих стрел (экспериментально)" />
+    <string id="RBM_CFG_ARROW_THICK_HINT" text="Экспериментально. При включённой &quot;Улучшенной визуализации стрел&quot; делает стрелы и арбалетные болты толще в полёте, чтобы их было легче заметить. Меняется только толщина летящего снаряда. Длина, размеры снарядов в колчане, на тетиве и в цели, а также попадания остаются прежними. Значение 1.00 отключает эффект. Изменение вступает в силу при следующем запуске или загрузке игры. По умолчанию: 1.00." />
+    <string id="RBM_CFG_AIM_ARC" text="Траектория при прицеливании (игрок, экспериментально)" />
+    <string id="RBM_CFG_AIM_ARC_HINT" text="Экспериментально. При прицеливании из лука или арбалета и при замахе пращой показывает предполагаемую траекторию снаряда пунктиром и отмечает точку падения. Расчёт учитывает начальную скорость снаряда и сопротивление воздуха. При взгляде от третьего лица камера поднимается и наклоняется вниз, когда вы целитесь вверх, чтобы точка падения оставалась на экране. Направление прицеливания сохраняется, а на время смещения камеры вместо перекрестия видна траектория. Работает также с дротиками, метательными топорами, ножами и камнями. Только для игрока. Требуется RBM Combat. По умолчанию: отключено." />
+    <string id="RBM_CFG_CAMPAIGN_HINT" text="Главный переключатель для RBM переработки компании: экономика добычи воинов, жалованье и содержание, достаток поселений, производство в деревнях и городах, караваны, учёт снаряжения в автобое и при расчёте силы войск, а также дополнения к интерфейсу кампании. При отключении кампания возвращается к правилам базовой игры и настройки этого раздела перестают действовать. Изменения интерфейса применяются после перезапуска игры. По умолчанию: включено." />
+    <string id="RBM_CFG_SIM_HIT_DETAIL_HINT" text="Записывает каждый рассчитанный удар в журнал автобоя. В крупном сражении это тысячи строк. Требуются &quot;Подробный автобой&quot; и &quot;Логирование подробного автобоя&quot;. По умолчанию: отключено." />
+    <string id="RBM_CFG_POWER_LOG_HINT" text="Раз в день записывает в logs/powerCalculation рядом с файлом настроек расчёт силы каждого отряда, включая бонусы навыков командира и силу одного воина каждого типа. Требуется &quot;Сила войнов на основе снаряжения&quot;. По умолчанию: отключено." />
+    
     <!-- Extra RBM item names (ids missing from RBM LOC-eng) -->
     <string id="160aqzPm" text="{.MI}Полэкс{.nn}-{.FI}бритва{.nn}" /> <!-- Warrazor -->
     <string id="18ZFPXsO" text="{.MI}Латный{.ajp} {.MI}сапог{.nnp} хускарла" /> <!-- Huscarl Plated Boots -->
