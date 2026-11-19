@@ -92,5 +92,89 @@
     <string id="y1YTxkmn" text="{.MI}Плечевой{.ajp} {.MI}ремень{.nnp}" />
     <string id="y9uMjAKT" text="{.MI}Укрепленный{.ajp} {.MI}замшевый{.ajp} {.MI}наплечник{.nnp}" />
     <string id="YEUFtX4G" text="{.PR}{.MI}Волчий{.nnp} {.MI}наплечник{.nnp}" />
+    <string id="rSEXAMUx" text="{.MI}Шлем{.nn} легионера" />    
+    <string id="SRZzySbP" text="{.MI}Лесной{.ajp} {.MI}сапог{.nnp} горцев" />
+    <string id="Szuxa9Bs" text="{.MI}Поношенный{.ajp} {.MI}сапог{.nnp}" />
+    <string id="Tj1Zb47Q" text="{.MI}Степной{.ajp} {.MI}кожаный{.ajp} {.MI}сапог{.nnp}" />
+    <string id="tKODIU0F" text="{.MI}Кожаный{.ajp} {.MI}пластинчатый{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="tMwsE9IR" text="{.MI}Кожаный{.ajp} {.MI}сапог{.nnp} с ремешками" />
+    <string id="tWfAPrPa" text="{.MI}Кольчужный{.ajp} {.MI}сапог{.nnp} всадника" />
+    <string id="uUGAMReu" text="{.MI}Качественный{.ajp} {.MI}городской{.ajp} {.MI}сапог{.nnp}" />
+    <string id="VDMkVMxt" text="{.FI}Тяжелый{.ajp} {.FI}кольчужный{.ajp} {.FI}рукавица{.nnp}" />
+    <string id="4jmcs2Xm" text="{.MI}Турнирный{.ajp} {.MI}болт{.nnp}" />
+    <string id="4KZekKff" text="{.MI}Сапог{.nnp} с обмоткой" />
+    <string id="4Ygp7P0Y" text="{.MI}Горский{.ajp} {.MI}кожаный{.ajp} {.MI}сапог{.nnp}" />
+    <string id="567zyLq5" text="{.MI}Клепаный{.ajp} {.MI}наплечник{.nnp} из обработанной кожи" />
+    <string id="6QNQosHv" text="{.MI}Кожаный{.ajp} {.MI}сапог{.nnp} с обмотками" />
+    <string id="9w40yGlZ" text="{.MI}Кожаный{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="aChUcrRt" text="{.MI}Чешуйчатый{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="AHQQp0O0" text="{.MI}Кожаный{.ajp} {.MI}пластинчатый{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="anDqDqQJ" text="{.FI}Кольчужный{.ajp} {.FI}рукавица{.nnp} с бронзовыми пластинами" />
+    <string id="B0E6Zfyk" text="{.MI}Тренировочный{.aj} {.MI}дротик{.nn}" />
+    <string id="bFm9jOft" text="{.MI}Кожаный{.ajp} {.MI}сапог{.nnp} с ремешками" />
+    <string id="CqMQXzUd" text="{.MI}Грубый{.aj} {.MI}гамбезон{.nn} пешего воина" />
+    <string id="D2ZuOT3H" text="{.MI}Укрепленный{.ajp} {.MI}бронзовый{.ajp} {.MI}пластинчатый{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="DhHBBpPf" text="{.MI}Простой{.ajp} {.MI}кожаный{.ajp} {.MI}сапог{.nnp}" />
+    <string id="e3nslzlA" text="{.MI}Каркасный{.aj} {.MI}шлем{.nn} с перьями поверх кожи" />
+    <string id="EyQTfFS6" text="{.MI}Плетеный{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="F9GB8lMZ" text="{.NI}Драный{.aj} {.NI}тряпье{.nn}" />
+    <string id="FptcHNb9" text="{.MI}Обмотанный{.ajp} {.MI}сапог{.nnp}" />
+    <string id="FQqaVHq2" text="{.MI}Сапог{.nnp} лесоруба" />
+    <string id="g7vxJhiz" text="{.MI}Легкий{.ajp} {.MI}болт{.nnp}" />
+    <string id="Ga5mCiLp" text="{.MI}Кожаный{.ajp} {.MI}сапог{.nnp} для верховой езды" />
+    <string id="hsRwbHSk" text="{.MI}Ланец{.nn} мамлюка" />
+    <string id="IOOTPpYj" text="{.MI}Сапог{.nnp} с фигурным верхом и меховой оторочкой" />
+    <string id="jPcTFkUi" text="{.FI}Кольчужный{.ajp} {.FI}рукавица{.nnp} с латными щитками" />
+    <string id="jVK5B86k" text="{.MI}Меховой{.ajp} {.MI}сапог{.nnp}" />
+    <string id="JXSZelwE" text="{.MI}Метательный{.ajp} {.MI}кинжал{.nnp} племенного воина" />
+    <string id="L7qYlJqn" text="{.MI}Сапог{.nnp} жителя лесов" />
+    <string id="MbwyqwX3" text="{.MI}Укрепленный{.ajp} пластинами {.MI}сапог{.nnp}" />
+    <string id="mIMhRKYa" text="{.FI}Обмотанный{.ajp} {.FI}кольчужный{.ajp} {.FI}рукавица{.nnp}" />
+    <string id="nq26Puio" text="{.MI}Тяжелый{.aj} {.MI}крестьянский{.aj} {.MI}арбалет{.nn}" />
+    <string id="NuWovN18" text="{.MI}Бронзовый{.ajp} {.MI}пластинчатый{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="P9wiCrIU" text="{.MI}Укрепленный{.ajp} {.MI}кольчужный{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="QA3k2I4A" text="{.MI}Метательный{.ajp} {.MI}нож{.nnp} с широким лезвием" />
+    <string id="qGzZ78bM" text="{.FI}Полоска{.nnp} проклепанной кожи" />
+    <string id="QlpyR6uc" text="{.MI}Пластинчатый{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="RmPPVmgJ" text="{.MI}Бронзовый{.ajp} {.MI}пластинчатый{.ajp} {.MI}наплечный{.ajp} {.MI}щиток{.nnp}" />
+    <string id="RU2EppgI" text="{.MI}Дамский{.ajp} {.MI}ботинок{.nnp}" />
+    <string id="t01v8qW7" text="{.FI}Роскошный{.ajp} {.FI}теплый{.ajp} {.FI}рукавица{.nnp}" />
+    <string id="twbUeZph" text="{.MI}Железный{.aj} {.MI}шлем{.nn} легионера поверх ткани" />
+    <string id="Uo2t80GH" text="{.MI}Украшенный{.ajp} {.MI}стальной{.ajp} {.MI}пластинчатый{.ajp} {.MI}наплечный{.ajp} {.MI}щиток{.nnp}" />
+    <string id="UuWPfE1x" text="{.MI}Чешуйчатый{.ajp} {.MI}сапог{.nnp}" />
+    <string id="uvSXUgT8" text="{.MI}Сапог{.nnp} наездника" />
+    <string id="vo9kYKNQ" text="{.MI}Пластинчатый{.ajp} {.MI}наплечный{.ajp} {.MI}щиток{.nnp}" />
+    <string id="vPAHwC3X" text="{.MI}Краденый{.ajp} {.MI}товар{.nnp}" />
+    <string id="VpxHysbZ" text="{.MI}Крепкий{.ajp} {.MI}кожаный{.ajp} {.MI}сапог{.nnp}" />
+    <string id="vRBg9ICF" text="{.MI}Клетчатый{.ajp} {.MI}плечевой{.ajp} {.MI}ремень{.nnp}" />
+    <string id="wi53b5PG" text="{.MI}Тяжелый{.ajp} {.MI}болт{.nnp}" />
+    <string id="XpzvP7hE" text="{.MI}Укрепленный{.ajp} {.MI}пластинчатый{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="xqE9aycc" text="{.FI}Ножной{.ajp} {.FI}обмотка{.nnp} жителя лесов" />
+    <string id="xwWYJb5A" text="{.MI}Кожаный{.ajp} {.MI}сапог{.nnp} в гармошку" />
+    <string id="XXGZLTN6" text="{.MI}Украшенный{.ajp} {.MI}латный{.ajp} {.MI}сапог{.nnp}" />
+    <string id="B7tbURzI" text="{.PR}{.FI}Волчья{.nn} {.FI}голова{.nn}" />
+    <string id="s7WRzaf2" text="{.PR}{.FI}Медвежья{.nn} {.FI}шкура{.nn}" />
+    
+    <!-- NavalDLC-->
+
+    <string id="5eUfSvDL" text="{.MI}Сапог{.nnp} с коротким голенищем" />
+    <string id="8d8xLbBH" text="{.MI}Северный{.ajp} {.MI}сапог{.nnp} налетчика" />
+    <string id="96SmfRN8" text="{.MI}Браслет{.nnp} северного налетчика" />
+    <string id="9jhbWP5f" text="{.MI}Нордский{.ajp} {.MI}латный{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="9uJYaxe3" text="{.FI}Бронзовый{.ajp} {.FI}перчатка{.nnp} налетчика" />
+    <string id="BvOMXDhA" text="{.MI}Высокий{.ajp} {.MI}сапог{.nnp} с ремешками" />
+    <string id="cahNTPOW" text="{.MI}Клепаный{.ajp} {.MI}наручный{.ajp} {.MI}щиток{.nnp}" />
+    <string id="CHhdu8A3" text="{.FI}Величественный{.ajp} {.FI}перчатка{.nnp}" />
+    <string id="coP0JrWQ" text="{.FI}Горящий{.ajp} {.FI}стрела{.nnp}" />
+    <string id="GL5XuZUs" text="{.MI}Бронзовый{.ajp} {.MI}сапог{.nnp} налетчика" />
+    <string id="lCaC2QVC" text="{.MI}Позолоченный{.ajp} {.MI}наручи{.nnp} налетчика" />
+    <string id="mMEBkvP9" text="{.MI}Поношенный{.ajp} {.MI}кожаный{.ajp} {.MI}сапог{.nnp}" />
+    <string id="NeCHVy6I" text="{.FI}Укрепленный{.ajp} {.FI}северный{.ajp} {.FI}кольчужный{.ajp} {.FI}рукавица{.nnp}" />
+    <string id="peTfjzWZ" text="{.FI}Стрела{.nnp} шепота" />
+    <string id="PrUts5OS" text="{.MI}Величественный{.ajp} {.MI}северный{.ajp} {.MI}наплечник{.nnp}" />
+    <string id="qAWN552z" text="{.FI}Кольчужный{.ajp} {.FI}рукавица{.nnp} с кожаным подбоем" />
+    <string id="uovbbXnc" text="{.MI}Горящий{.ajp} {.MI}болт{.nnp}" />
+    <string id="YHmObN5p" text="{.MI}Величественный{.ajp} {.MI}железный{.ajp} {.MI}сапог{.nnp}" />
+    <string id="IK9aaUNt" text="{.FI}Укрепленный{.aj} {.PR}{.FI}волчья{.nn} {.FI}голова{.nn}" />
   </strings>
 </base>

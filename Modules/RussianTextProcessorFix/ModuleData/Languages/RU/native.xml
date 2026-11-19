@@ -6,12 +6,25 @@
   <strings>
     <string id="1sbJQR4H" text="{.MA}Грабитель{.nnp}" />
     <string id="e6csp4ha" text="{.MA}Степной{.ajp} {.MA}бандит{.nnp}" />
+    <string id="8qg72H8Z" text="{.MA}Племенной{.aj} {.MA}воин{.nn}" />
+    <string id="HMbGb1V2" text="{.MA}Деревенский{.aj} {.MA}ополченец{.nn}" />
+    <string id="NJRUb0C1" text="{.MA}Палатинский{.aj} {.MA}гвардеец{.nn}" />
+    <string id="steppebowtroop" text="{.MA}Степной{.aj} {.MA}лучник{.nn}" />
+
+    <string id="Settlements.Settlement.name.hideout_seaside_14" text="{.NI}Прибрежный{.aj} {.NI}укрытие{.nn}" />
 
     <string id="F4RMyaR5" text="Вы столкнулись с {._}{PARTY}{.i}." />
     <string id="g7zo28KR" text="Вы столкнулись с {._}{PARTY}{.i}. У них нет никаких шансов против вашей мощи, и они сдаются." />
     <string id="hqIIEur1" text="Вы столкнулись с {._}{ARMY}{.i}." />
     <string id="trRLa9pi" text="Вы столкнулись с {._}{PARTY}{.i}. Если вы начнете сражение, {KINGDOM} {?IS_PLURAL_WORD_GROUP(KINGDOM)}объявят{?}объявит{\?} вам войну." />
     <string id="OWCoBElc" text="Вы в плену у {._}{PARTY_NAME}{.g}." />
+    <string id="Z5RlxyPJ" text="Вы пробыли в плену у {PARTY_NAME}{.g} {NUMBER_OF_DAYS} дн." />
+    <string id="ZxcnmaXi" text="Вы прибыли грабить {SETTLEMENT}{.a}. Никакого сопротивления вы не встретили. Если опустошить эту деревню, {KINGDOM} {?IS_PLURAL_WORD_GROUP(KINGDOM)}объявят{:}объявит{\?} вам войну." />
+    <string id="OBXNbvkK" text="Вы пытаетесь заставить жителей деревень прислать вам товары, но некоторые из них отказываются. Если вы вступите с ними в бой, {KINGDOM} {?IS_PLURAL_WORD_GROUP(KINGDOM)}объявят{:}объявит{\?} вам войну." />
+    <string id="ySlVPZyF" text="Вы пытаетесь заставить знать прислать вам рекрутов, но некоторые из них отказываются. Если вы вступите с ними в бой, {KINGDOM} {?IS_PLURAL_WORD_GROUP(KINGDOM)}объявят{:}объявит{\?} вам войну." />
+    <string id="1AcoIQVl" text="Вы прибыли, чтобы разграбить {SETTLEMENT}{.a}. Часть жителей решила оказать вам сопротивление. Если вы опустошите эту деревню, {KINGDOM} {?IS_PLURAL_WORD_GROUP(KINGDOM)}объявят{:}объявит{\?} вам войну." />
+    <string id="DaX6bsaD" text="{ENEMY_PARTY_NAME} {?IS_PLURAL_WORD_GROUP(ENEMY_PARTY_NAME)}нападают{:}нападает{\?} на {CLAN_PARTY_NAME}{.a} у поселения {SETTLEMENT_NAME}" />
+
     <string id="minuteabbr" text="мин" />
 
     <string id="C0llOApK" text="{.FI}Армия{.nn} {HERO}{.g}" />
