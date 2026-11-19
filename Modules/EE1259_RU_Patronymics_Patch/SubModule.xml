@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Id value="EE1259_RU_Patronymics_Patch" />
+  <Name value="EE1259 RU Patronymics Patch" />
+  <Version value="v1.0.0" />
+  <Author value="Anton M" />
+  <DefaultModule value="false" />
+  <ModuleCategory value="Singleplayer" />
+  <ModuleType value="Community" />
+
+  <DependedModules>
+    <DependedModule Id="Bannerlord.Harmony" />
+    <DependedModule Id="LT_EE1259_Core13" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="LT_EE1259_Core13" order="LoadBeforeThis" />
+  </DependedModuleMetadatas>
+
+  <SubModules>
+    <SubModule>
+      <Name value="EE1259 RU Patronymics Patch" />
+      <DLLName value="EE1259RussianPatronymics.dll" />
+      <SubModuleClassType value="EE1259RussianPatronymics.SubModule" />
+      <Tags />
+    </SubModule>
+  </SubModules>
+</Module>

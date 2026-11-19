@@ -57,7 +57,7 @@
     <string id="Dobrynka" text="{.MA}Добрынка"/>
     <string id="Domash" text="{.MA}Домаш"/>
     <string id="Dragomir" text="{.MA}Драгомир"/>
-    <string id="Elferii" text="{.MA}Эльферий"/>
+    <string id="Elferii" text="{.MA}Елевферий"/>
     <string id="Esif" text="{.MA}Есиф"/>
     <string id="Esip" text="{.MA}Есип"/>
     <string id="Esip’ko" text="{.MA}Есипко"/>
@@ -293,14 +293,14 @@
     <string id="Vasel" text="{.MA}Васель"/>
     <string id="Vaseli" text="{.MA}Васелий"/>
     <string id="Vaselii" text="{.MA}Васелий"/>
-    <string id="Vasil" text="{.MA}Васил"/>
+    <string id="Vasil" text="{.MA}Василь"/>
     <string id="Vasilei" text="{.MA}Василий"/>
     <string id="Vasili" text="{.MA}Василий"/>
     <string id="Vasilii" text="{.MA}Василий"/>
     <string id="Vasilij" text="{.MA}Василий"/>
     <string id="Vasilko" text="{.MA}Василько"/>
     <string id="Vaske" text="{.MA}Васька"/>
-    <string id="Vasyl" text="{.MA}Васил"/>
+    <string id="Vasyl" text="{.MA}Василь"/>
     <string id="Vasylko" text="{.MA}Василько"/>
     <string id="Vasylyi" text="{.MA}Василий"/>
     <string id="Velimir" text="{.MA}Велимир"/>
