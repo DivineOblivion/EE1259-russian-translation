@@ -22,8 +22,8 @@
 
 ## Поддерживаемые версии модов
 
-- [EE1259](https://www.nexusmods.com/mountandblade2bannerlord/mods/6724): v9.4.0
-- [Diplomacy](https://www.nexusmods.com/mountandblade2bannerlord/mods/832): v1.5.5
+- [EE1259](https://www.nexusmods.com/mountandblade2bannerlord/mods/6724): v9.5.0
+- [Diplomacy](https://www.nexusmods.com/mountandblade2bannerlord/mods/832): v1.5.5-v1.5.7
 - [RBM](https://www.nexusmods.com/mountandblade2bannerlord/mods/832): v4.5.3
 
 ## Подготовка к установке
