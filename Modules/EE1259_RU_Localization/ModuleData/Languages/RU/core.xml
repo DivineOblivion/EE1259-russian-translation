@@ -1118,6 +1118,7 @@
     <string id="EE001100" text="Преданность {FAITH_NAME}{.d} возросла на {AMOUNT} ед."/>
     <string id="EE001101" text="Преданность {FAITH_NAME}{.d} уменьшилась на {AMOUNT} ед."/>
     <string id="EE001102" text="Вы на военной службе у {MSERVICE_LORD}{.g}{newline}{STRATEGY}"/>
+    <string id="EE001201" text="Зажать Shift: 5 за раз, Ctrl: максимум"/>
     <string id="EE001234" text="Эти наёмники обязались служить ещё как минимум {DAYS} день."/>
     <string id="EE001235" text="Эти наёмники обязались служить ещё как минимум {DAYS} {?(HIGH > 4)}дней{:?(HIGH > 1)}дня{:}день{\?}."/>
     <string id="EE001236" text="Неизвестно, как долго эти наёмники ещё будут служить."/>
@@ -1611,6 +1612,69 @@
     <string id="EE001724" text="Текущие владения: {COUNT}"/>
     <string id="EE001725" text="Будет участвовать в сражениях."/>
     <string id="EE001726" text="Останется в лагере на время сражений."/>
+    <string id="EE001727" text="Поговорить с пленниками"/>
+    <string id="EE001728" text="С кем из пленников вы хотите поговорить?"/>
+    <string id="EE001729" text="Бесплатные воины 6-го класса"/>
+    <string id="EE001730" text="Ваш отряд"/>
+    <string id="EE001731" text="Владения"/>
+    <string id="EE001732" text="Пусто"/>
+    <string id="EE001733" text="Всего влияния: {INFLUENCE}{INFLUENCE_ICON}"/>
+    <string id="EE001734" text="{COUNT} ({FREE} бесплатно)"/>
+    <string id="EE001735" text="Влияние за воинов 6-го класса в гарнизонах списывается, только если в вашем отряде есть хотя бы один воин этого класса."/>
+    <string id="EE001736" text="Влияние не списывается, пока вы находитесь на военной службе."/>
+    <string id="EE001737" text="Закрыть"/>
+    <string id="EE001738" text="Воин"/>
+    <string id="EE001739" text="Количество"/>
+    <string id="EE001740" text="Религия"/>
+    <string id="EE001741" text="Влияние"/>
+    <string id="EE001742" text="{INFLUENCE}{INFLUENCE_ICON}"/>
+    <string id="EE001743" text="Класс клана {TIER} × 5 = {COUNT}. Эти слоты покрывают воинов 6-го класса только в вашем отряде. Сначала воинов другого вероисповедания, затем вашего. Войска из гарнизова не покрываются."/>
+    <string id="EE001744" text="Всего воинов: {COUNT}"/>
+    <string id="EE001745" text="Бесплатных воинов: {COUNT}"/>
+    <string id="EE001746" text="Воинов с расходом влияния: {COUNT}"/>
+    <string id="EE001747" text="Стоимость/воин"/>
+    <string id="EE001748" text="У вас нет войнов 6 класса"/>
+    <string id="EE001749" text="Мне нужно выкупить из плена одного из своих людей."/>
+    <string id="EE001750" text="По поводу пленников…"/>
+    <string id="EE001751" text="Что насчет них?"/>
+    <string id="EE001752" text="Выкупи наших людей из плена…"/>
+    <string id="EE001753" text="Освободи пленных лордов за выкуп…"/>
+    <string id="EE001754" text="Хорошо."/>
+    <string id="EE001755" text="Никого из наших нет в плену."/>
+    <string id="EE001756" text="У нас нет захваченных лордов."/>
+    <string id="EE001757" text="Не во время битвы."/>
+    <string id="EE001758" text="Выкупить наших людей"/>
+    <string id="EE001759" text="Отпустить за выкуп"/>
+    <string id="EE001760" text="Этот человек уже не в плену."/>
+    <string id="EE001761" text="Недостаточно золота."/>
+    <string id="EE001762" text="Этот лорд уже не в плену."/>
+    <string id="EE001763" text="{NAME} теперь на свободе. Выкуп составил {GOLD}{GOLD_ICON}"/>
+    <string id="EE001764" text="{NAME} — {GOLD}{GOLD_ICON}"/>
+    <string id="EE001765" text="Недостаточно золота. Нужно {GOLD}{GOLD_ICON}"/>
+    <string id="EE001766" text="В плену ({HOLDER}). Темница вредит делам, а сну — и подавно."/>
+    <string id="EE001767" text="В плену ({HOLDER}). Выкуп невелик, но медлить нельзя."/>
+    <string id="EE001768" text="В плену ({HOLDER}). Славится мастерством ({SKILL})."/>
+    <string id="EE001769" text="В плену ({HOLDER})."/>
+    <string id="EE001770" text="{PLACE}. Отпустить за {GOLD}{GOLD_ICON}"/>
+    <string id="EE001771" text="неизвестно у кого"/>
+    <string id="EE001772" text="В нашем отряде"/>
+    <string id="EE001773" text="У нас в плену"/>
+    <string id="EE001774" text="разные ремёсла"/>
+    <string id="EE001775" text="{NAME} вернулся и вне себя от ярости. Уплачено {GOLD}{GOLD_ICON}"/>
+    <string id="EE001776" text="{NAME} не отпускает вашу руку. Уплачено {GOLD}{GOLD_ICON}"/>
+    <string id="EE001777" text="{NAME} снова в отряде. Уплачено {GOLD}{GOLD_ICON}"/>
+    <string id="EE001778" text="Авторитет преступника повысился на {CRIME}, а известность снизилась на {RENOWN}."/>
+    <string id="EE001779" text="Авторитет преступника повысился на {CRIME}."/>
+    <string id="EE001780" text="Известность снизилась на {RENOWN}."/>
+    <string id="EE001781" text="Авторитет преступника +{CRIME}, известность −{RENOWN}, штраф {GOLD}{GOLD_ICON}"/>
+    <string id="EE001782" text="Авторитет преступника +{CRIME}, штраф {GOLD}{GOLD_ICON}"/>
+    <string id="EE001783" text="Боевой дух отряда снизился на {MORALE}, а известность — на {RENOWN}."/>
+    <string id="EE001784" text="Вы сильно обгорели и потеряли сознание."/>
+    <string id="EE001785" text="Дичи мало. Следующая охота принесёт меньше добычи, а может, и вовсе ничего."/>
+    <string id="EE001786" text="На воде тихо. Следующая рыбалка принесёт меньше улова, а может, и вовсе ничего."/>
+    <string id="EE001787" text="Пчелиные гнёзда потревожены. Повторные поиски принесут меньше добычи, а может, и вовсе ничего."/>
+    <string id="EE001788" text="Нанять всех в гарнизон"/>
+    <string id="EE001789" text="ОШИБКА: мод LT_PNG_Banners уже встроен в EE1259. Отключите его в списке модов."/>
 
     <string id="EE1259ArmyHealthy" text="Боеспособные"/>
     <string id="EE1259ArmyLordsPartyMen" text="В отрядах лордов"/>

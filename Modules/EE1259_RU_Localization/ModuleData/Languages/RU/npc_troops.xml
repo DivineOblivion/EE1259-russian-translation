@@ -128,6 +128,12 @@
     <string id="estonian_caravan_guard" text="Эстонский охранник каравана"/>
     <string id="estonian_veteran_caravan_guard" text="Эстонский охранник каравана (вет.)"/>
 
+    <string id="german_1" text="{.MA}Немецкий{.aj} {.MA}призывник{.nn} «Aufgebot»"/>
+    <string id="german_3" text="{.MA}Немецкий{.aj} {.MA}воин{.nn}"/>
+    <string id="german_4" text="{.MA}Немецкий{.aj} {.MA}стрелок{.nn}"/>
+    <string id="german_5" text="{.MA}Немецкий{.aj} {.MA}ополченец{.nn}-{.MA}арбалетчик{.nn}"/>
+    <string id="german_6" text="{.MA}Немецкий{.aj} {.MA}копейщик{.nn}"/>
+    <string id="german_7" text="{.MA}Немецкий{.aj} {.MA}воин{.nn} с топором"/>
     <string id="german_9" text="{.MA}Немецкий{.aj} {.MA}легкий{.aj} {.MA}всадник{.nn}"/>
     <string id="german_10" text="{.MA}Немецкий{.aj} {.MA}обученный{.aj} {.MA}легкий{.aj} {.MA}всадник{.nn}"/>
     <string id="german_11" text="{.MA}Немецкий{.aj} {.MA}конный{.aj} {.MA}сержант{.nn}"/>
