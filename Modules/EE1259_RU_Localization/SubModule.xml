@@ -4,8 +4,7 @@
   <Id value="EE1259_RU_Localization" />
   <Version value="v1.4.0" />
 	<Author value="Anton M" />
-  <SingleplayerModule value="true" />
-  <MultiplayerModule value="false" />
+  <ModuleCategory value="Singleplayer" />
 
   <DependedModules>
     <DependedModule Id="LT_EE1259_Assets" />
@@ -13,7 +12,7 @@
   </DependedModules>
 
   <DependedModuleMetadatas>
-    <DependedModuleMetadata Id="LT_EE1259_Assets" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="LT_EE1259_Assets" order="LoadBeforeThis" />
   </DependedModuleMetadatas>
 
   <SubModules />

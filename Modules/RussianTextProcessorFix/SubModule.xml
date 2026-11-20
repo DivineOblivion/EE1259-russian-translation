@@ -4,8 +4,7 @@
   <Id value="RussianTextProcessorFix" />
   <Version value="v1.1.1" />
 	<Author value="Anton M" />
-  <SingleplayerModule value="true" />
-  <MultiplayerModule value="false" />
+  <ModuleCategory value="Singleplayer" />
 
   <DependedModules>
     <DependedModule Id="Native" />
@@ -16,11 +15,11 @@
   </DependedModules>
 
   <DependedModuleMetadatas>
-    <DependedModuleMetadata Id="Bannerlord.Harmony" order="LoadBeforeThis" />
-    <DependedModuleMetadata Id="Native" order="LoadBeforeThis" />
-    <DependedModuleMetadata Id="SandBoxCore" order="LoadBeforeThis" />
-    <DependedModuleMetadata Id="Sandbox" order="LoadBeforeThis" />
-    <DependedModuleMetadata Id="StoryMode" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Native" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="StoryMode" order="LoadBeforeThis" />
   </DependedModuleMetadatas>
 
   <SubModules>
