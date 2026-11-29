@@ -1614,7 +1614,7 @@
     <string id="EE001726" text="Останется в лагере на время сражений."/>
     <string id="EE001727" text="Поговорить с пленниками"/>
     <string id="EE001728" text="С кем из пленников вы хотите поговорить?"/>
-    <string id="EE001729" text="Бесплатные воины 6-го класса"/>
+    <string id="EE001729" text="Бесплатные воины 6-го класса: {COUNT}"/>
     <string id="EE001730" text="Ваш отряд"/>
     <string id="EE001731" text="Владения"/>
     <string id="EE001732" text="Пусто"/>
@@ -1654,8 +1654,8 @@
     <string id="EE001766" text="В плену ({HOLDER}). Темница вредит делам, а сну — и подавно."/>
     <string id="EE001767" text="В плену ({HOLDER}). Выкуп невелик, но медлить нельзя."/>
     <string id="EE001768" text="В плену ({HOLDER}). Славится мастерством ({SKILL})."/>
-    <string id="EE001769" text="В плену ({HOLDER})."/>
-    <string id="EE001770" text="{PLACE}. Отпустить за {GOLD}{GOLD_ICON}"/>
+    <string id="EE001769" text="В плену ({HOLDER}). Королевство: {KINGDOM}. Клан: {CLAN}."/>
+    <string id="EE001770" text="{PLACE}. Королевство: {KINGDOM}. Клан: {CLAN}. Отпустить за {GOLD}{GOLD_ICON}"/>
     <string id="EE001771" text="неизвестно у кого"/>
     <string id="EE001772" text="В нашем отряде"/>
     <string id="EE001773" text="У нас в плену"/>
@@ -1675,6 +1675,10 @@
     <string id="EE001787" text="Пчелиные гнёзда потревожены. Повторные поиски принесут меньше добычи, а может, и вовсе ничего."/>
     <string id="EE001788" text="Нанять всех в гарнизон"/>
     <string id="EE001789" text="ОШИБКА: мод LT_PNG_Banners уже встроен в EE1259. Отключите его в списке модов."/>
+    <string id="EE001790" text="{NAME} вышел на свободу. Уплачено {GOLD}{GOLD_ICON}"/>
+    <string id="EE001791" text="Подкупить ополчение (+10 верности) за 10тыс.{GOLD_ICON}"/>
+    <string id="EE001792" text="Верность в {SETTLEMENT}{.l} на опасно низком уровне."/>
+    <string id="EE001793" text="Выбрать лучшие детали"/>
 
     <string id="EE1259ArmyHealthy" text="Боеспособные"/>
     <string id="EE1259ArmyLordsPartyMen" text="В отрядах лордов"/>
