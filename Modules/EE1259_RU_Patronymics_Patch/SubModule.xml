@@ -2,7 +2,7 @@
 <Module>
   <Id value="EE1259_RU_Patronymics_Patch" />
   <Name value="EE1259 RU Patronymics Patch" />
-  <Version value="v1.0.0" />
+  <Version value="v1.0.1" />
   <Author value="Anton M" />
   <DefaultModule value="false" />
   <ModuleCategory value="Singleplayer" />
@@ -10,11 +10,11 @@
 
   <DependedModules>
     <DependedModule Id="Bannerlord.Harmony" />
-    <DependedModule Id="LT_EE1259_Core13" />
+    <DependedModule Id="LT_EE1259_Core15" />
   </DependedModules>
   <DependedModuleMetadatas>
     <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" />
-    <DependedModuleMetadata id="LT_EE1259_Core13" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="LT_EE1259_Core15" order="LoadBeforeThis" />
   </DependedModuleMetadatas>
 
   <SubModules>
