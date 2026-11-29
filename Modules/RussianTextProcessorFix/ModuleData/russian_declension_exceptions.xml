@@ -98,6 +98,20 @@
         <Form case=".lp" value="вдовотворцах" />
     </Word>
 
+    <Word value="сестра">
+        <Form case=".p" value="сёстры" />
+        <Form case=".g" value="сестры" />
+        <Form case=".gp" value="сестёр" />
+        <Form case=".d" value="сестре" />
+        <Form case=".dp" value="сёстрам" />
+        <Form case=".a" value="сестру" />
+        <Form case=".ap" value="сестёр" />
+        <Form case=".i" value="сестрой" />
+        <Form case=".ip" value="сёстрами" />
+        <Form case=".l" value="сестре" />
+        <Form case=".lp" value="сёстрах" />
+    </Word>
+
     <Word value="сапог">
         <Form case=".gp" value="сапог" />
     </Word>

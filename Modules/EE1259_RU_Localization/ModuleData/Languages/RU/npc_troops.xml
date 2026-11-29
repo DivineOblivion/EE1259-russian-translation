@@ -173,7 +173,7 @@
     <string id="mongol_16" text="{.MA}Монгольский{.nn} {.MA}дархан{.nn}"/>
     <string id="mongol_17" text="{.MA}Монгольский{.nn} {.MA}тяжелый{.aj} {.MA}конный{.aj} {.MA}лучник{.nn}"/>
     <string id="mongol_18" text="{.MA}Монгольский{.nn} {.MA}тяжелый{.aj} {.MA}ланцер{.nn}"/>
-    <string id="mongol_19" text="{.MA}Монгольский{.nn} {.MA}кешик{.nn}"/>
+    <string id="mongol_19" text="{.MA}Монгольский{.nn} {.MA}кэшик{.nn}"/>
     <string id="mongol_20" text="{.MA}Монгольский{.nn} {.MA}стражник{.nn} хана"/>
     <string id="mongol_caravan_master" text="Монгольский хозяин каравана"/>
     <string id="mongol_armed_trader" text="Монгольский вооруженный торговец"/>
