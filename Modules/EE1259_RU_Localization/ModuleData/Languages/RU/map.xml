@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Русский" />
+  </tags>
+  <strings>
+    <string id="ee_mapname_baltic_sea" text="Балтийское море"/>
+    <string id="ee_mapname_baltic_sea_secondary" text="Mare Balticum"/>
+
+    <string id="ee_mapname_curisch_haff" text="Куршский залив"/>
+    <string id="ee_mapname_curisch_haff_secondary" text="Curisch Haff"/>
+
+    <string id="ee_mapname_river_nemunas" text="Неман"/>
+    <string id="ee_mapname_river_nemunas_secondary" text="Memele"/>
+
+    <string id="ee_mapname_river_dubysa" text="Дубиса"/>
+    <string id="ee_mapname_river_dubysa_secondary" text="Dubisse"/>
+
+    <string id="ee_mapname_river_neris" text="Нярис"/>
+
+    <string id="ee_mapname_river_venta" text="Вента"/>
+    <string id="ee_mapname_river_venta_secondary" text="Windau"/>
+
+    <string id="ee_mapname_river_daugava" text="Даугава"/>
+    <string id="ee_mapname_river_daugava_secondary" text="Düna"/>
+
+    <string id="ee_mapname_river_minija" text="Миния"/>
+    <string id="ee_mapname_river_minija_secondary" text="Minge"/>
+
+    <string id="ee_mapname_river_nevezis" text="Невяжа"/>
+    <string id="ee_mapname_river_nevezis_secondary" text="Newese"/>
+
+    <string id="ee_mapname_river_sventoji" text="Свента"/>
+    <string id="ee_mapname_river_sventoji_secondary" text="Swente"/>
+
+    <string id="ee_mapname_river_musa" text="Муса"/>
+    <string id="ee_mapname_river_musa_secondary" text="Muhs"/>
+
+    <string id="ee_mapname_river_lielupe" text="Лиелупе"/>
+    <string id="ee_mapname_river_lielupe_secondary" text="Semgaller Aa"/>
+
+    <string id="ee_mapname_river_gauja" text="Гауя"/>
+    <string id="ee_mapname_river_gauja_secondary" text="Livländische Aa"/>
+
+    <string id="ee_mapname_river_aiviekste" text="Айвиексте"/>
+    <string id="ee_mapname_river_aiviekste_secondary" text="Ewst"/>
+
+    <string id="ee_mapname_river_neva" text="Нева"/>
+    <string id="ee_mapname_river_neva_secondary" text=" "/>
+
+    <string id="ee_mapname_river_volkhov" text="Волхов"/>
+    <string id="ee_mapname_river_volkhov_secondary" text=" "/>
+
+    <string id="ee_mapname_river_dnepr" text="Днепр"/>
+
+    <string id="ee_mapname_river_pripet" text="Припять"/>
+
+    <string id="ee_mapname_river_nareva" text="Нарев"/>
+    <string id="ee_mapname_river_nareva_secondary" text="Narew"/>
+
+    <string id="ee_mapname_river_bug" text="Буг"/>
+
+    <string id="ee_mapname_river_vistula" text="Висла"/>
+    <string id="ee_mapname_river_vistula_secondary" text="Wisła"/>
+
+    <string id="ee_mapname_river_pregel" text="Прегель"/>
+    <string id="ee_mapname_river_pregel_secondary" text="Pregel"/>
+
+    <string id="ee_mapname_river_wieprz" text="Вепш"/>
+
+    <string id="ee_mapname_river_biebrza" text="Бебжа"/>
+
+    <string id="ee_mapname_river_alna" text="Альна"/>
+
+    <string id="ee_mapname_river_drewenz" text="Дрвенца"/>
+
+    <string id="ee_mapname_river_pilica" text="Пилица"/>
+
+    <string id="ee_mapname_river_dunajec" text="Дунаец"/>
+
+    <string id="ee_mapname_river_san" text="Сан"/>
+
+    <string id="ee_mapname_river_dnestr" text="Днестр"/>
+
+    <string id="ee_mapname_river_styr" text="Стырь"/>
+
+    <string id="ee_mapname_river_teterev" text="Тетерев"/>
+
+    <string id="ee_mapname_lake_peipus" text="Чудское озеро"/>
+
+    <string id="ee_mapname_lake_pihkva" text="Псковское озеро"/>
+
+    <string id="ee_mapname_lake_ilmer" text="Илмерь"/>
+
+    <string id="ee_mapname_lake_nevo" text="Ладожское озеро"/>
+
+    <string id="ee_mapname_lake_onego" text="Онежское озеро"/>
+
+    <string id="ee_mapname_lake_beloozero" text="Белоозеро"/>
+
+    <string id="ee_mapname_lake_spirding" text="Спирдингское озеро"/>
+
+    <string id="ee_mapname_lake_lowentin" text="Лёвентинское озеро"/>
+
+    <string id="ee_mapname_land_wiltnisse" text="Дикие земли"/>
+    <string id="ee_mapname_land_wiltnisse_secondary" text="Wiltnisse"/>
+
+    <string id="ee_mapname_land_polesie" text="Полесье"/>
+  </strings>
+</base>

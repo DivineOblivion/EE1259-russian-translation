@@ -12,6 +12,7 @@
   <LanguageFile xml_path="RU/kingdoms.xml" />
   <LanguageFile xml_path="RU/religions.xml" />
   <LanguageFile xml_path="RU/ships.xml" />
+  <LanguageFile xml_path="RU/map.xml" />
   <LanguageFile xml_path="RU/culture/crusader.xml" />
   <LanguageFile xml_path="RU/culture/danish.xml" />
   <LanguageFile xml_path="RU/culture/estonian.xml" />
