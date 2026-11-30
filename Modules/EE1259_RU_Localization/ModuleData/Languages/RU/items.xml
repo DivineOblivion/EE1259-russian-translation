@@ -420,7 +420,7 @@
     <string id="lt_rus_javelin_type2" text="{.MI}Русский{.aj} {.MI}дротик{.nn} «Сулица» [тип 2 XII-XIII]"/>
     <string id="lt_rus_javelin_type3" text="{.MI}Русский{.aj} {.MI}дротик{.nn} «Сулица» [тип 3 XI-XIII]"/>
     <string id="lt_rus_khortysia_1h_sword" text="{.MI}Русский{.aj} {.MI}меч{.nn} из Хортицы [X]"/>
-    <string id="lt_rus_kismena_1h_axe" text="{.FI}Русский{.aj} {.FI}Киснемаский{.aj} {.FI}секира{.nn}"/>
+    <string id="lt_rus_kismena_1h_axe" text="{.FI}Русский{.aj} {.FI}Киснемский{.aj} {.FI}секира{.nn}"/>
     <string id="lt_rus_lance" text="{.NI}Русский{.aj} {.NI}кавалерийский{.aj} {.NI}копье{.nn}"/>
     <string id="lt_rus_novgorod_1h_sword" text="{.MI}Русский{.aj} {.MI}меч{.nn} из Новгорода"/>
     <string id="lt_rus_pernach_1h" text="{.MI}Русский{.aj} {.MI}пернач{.nn}"/>
